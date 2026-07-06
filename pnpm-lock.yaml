@@ -16,26 +16,26 @@ importers:
         version: 4.4.3
     devDependencies:
       '@commitlint/cli':
-        specifier: ^21.1.0
-        version: 21.1.0(@types/node@26.0.1)(conventional-commits-parser@6.4.0)(typescript@6.0.3)
+        specifier: ^21.2.0
+        version: 21.2.0(@types/node@26.1.0)(conventional-commits-parser@6.4.0)(typescript@6.0.3)
       '@commitlint/config-conventional':
-        specifier: ^21.1.0
-        version: 21.1.0
+        specifier: ^21.2.0
+        version: 21.2.0
       '@playwright/test':
         specifier: ^1.61.1
         version: 1.61.1
       '@types/node':
-        specifier: ^26.0.1
-        version: 26.0.1
+        specifier: ^26.1.0
+        version: 26.1.0
       '@typescript-eslint/eslint-plugin':
-        specifier: ^8.62.0
-        version: 8.62.0(@typescript-eslint/parser@8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+        specifier: ^8.62.1
+        version: 8.62.1(@typescript-eslint/parser@8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
       '@typescript-eslint/parser':
-        specifier: ^8.62.0
-        version: 8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+        specifier: ^8.62.1
+        version: 8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
       allure:
-        specifier: ^3.13.2
-        version: 3.13.2(preact@10.29.3)(typescript@6.0.3)
+        specifier: ^3.14.1
+        version: 3.14.1(preact@10.29.4)(typescript@6.0.3)
       allure-js-commons:
         specifier: ^3.10.2
         version: 3.10.2(allure-playwright@3.10.2(@playwright/test@1.61.1))
@@ -55,112 +55,112 @@ importers:
         specifier: ^17.0.8
         version: 17.0.8
       prettier:
-        specifier: ^3.9.1
-        version: 3.9.1
+        specifier: ^3.9.4
+        version: 3.9.4
       tsx:
-        specifier: ^4.22.4
-        version: 4.22.4
+        specifier: ^4.23.0
+        version: 4.23.0
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
 
 packages:
 
-  '@allurereport/aql@3.13.2':
-    resolution: {integrity: sha512-EJgTyDJPCB08pNev3PIztYZcuMkPEaLhm1CuQIiwmY4uItTkQJnqtrZxXxK2GcDnpW18OgSwZM5Ec7rTAYtaww==}
+  '@allurereport/aql@3.14.1':
+    resolution: {integrity: sha512-NWE1h1HQICXZmLaIef0ABRiV6fK0Qc6wZ7jOCfTbjTHGoUV5l3bc2QDe2euGBlWGUiZvCCTPu0hqqKc9vVfYGg==}
 
-  '@allurereport/charts-api@3.13.2':
-    resolution: {integrity: sha512-lSM1k4m8FSETQsAxInHA8Va/+ef/4bnGEVBizTj7LH8g+qfOtxDlO497g1ar/JS0gnxNo3SvEys4+0e2AfnkOA==}
+  '@allurereport/charts-api@3.14.1':
+    resolution: {integrity: sha512-BXcyUXuXu+w4uxvHNLdOlbGDOF+y9yJGvTyVK7f9Lp18LbkBFKdLUo0E2vnCASoZJEYpGQyK6fneiPDuDeH0Tg==}
 
-  '@allurereport/ci@3.13.2':
-    resolution: {integrity: sha512-TV7m1cU2hDbQDJSMo2wjFDq52vmOCVYWsdRR8Eg2N5RDEThh65rweFvAVtuC1fboIWq8yTvcAX5HmW1szgZZNw==}
+  '@allurereport/ci@3.14.1':
+    resolution: {integrity: sha512-wYqBhkJYpkbmBmiMZBeMrnWvzKkXPlWWzXOVx/7VE1zn0J/V42W3g3asJ60eNXLPHAVHaxR/elaQRi9/UchUAA==}
 
-  '@allurereport/core-api@3.13.2':
-    resolution: {integrity: sha512-YvYmI+3TAGdwzH4st5KaQeK6h+nLFxLreLIU/gz+DWCG5EKxyF2BPbsQwv36Y164mRRN2/OQiL+NhujZZLvICw==}
+  '@allurereport/core-api@3.14.1':
+    resolution: {integrity: sha512-c6bi0/j+wxQu4Z0+y1B74oI2pK11ch48O0ViyVVp4Z/zs1q70GDsT8i4f3G6Zjq4yt6VlEfymnWHaj+TUEccbA==}
 
-  '@allurereport/core@3.13.2':
-    resolution: {integrity: sha512-ydepgkBdIH86xiQc2h1mv1XJT5azP+coNbiIM08GSRLmM5vnLkSTNMu0HtExPJ5Oi4JdUOZjLFg9XpfmIJjH1Q==}
+  '@allurereport/core@3.14.1':
+    resolution: {integrity: sha512-VQ+yqPO0XmjhOdmpVQpMcb4bWZp0v+mzn1L9csNeNUTOUzIdGZNKqg3dgPqZSfvt1GvFUxgOekijNAkpB9YnZQ==}
 
-  '@allurereport/directory-watcher@3.13.2':
-    resolution: {integrity: sha512-kkySKtGptLIA76x14E0Y2jW8PMHpG9gRiVouDIJOBTF1JnpJMhVaO7mNTG94umuvpU4DyzXF05OdomTbLrD8uw==}
+  '@allurereport/directory-watcher@3.14.1':
+    resolution: {integrity: sha512-/oo6GF8YJekchOsXkr15dXQfI16hyCiJYbDgcxbEbqixT8Vq/qrU/K5JlH4IxxYHhnO6k7Wk6YL/x/islLerMA==}
 
-  '@allurereport/git@3.13.2':
-    resolution: {integrity: sha512-B3TZKlEoXD+YDjvUyptMsDCUpOwhm4OUQr+zuPNSR3uXkWawwRBao9RjQSHVWo72k/hphMQLXJMnzelXpt+wXw==}
+  '@allurereport/git@3.14.1':
+    resolution: {integrity: sha512-1jCdf8/Oh4OLsDs8CvsCO2SlwcL47u6jdhu0dB9gSM96M21g4CqNdKBuktTGmIYoj3K1XA/pJQd8dUlHODPfhw==}
 
-  '@allurereport/plugin-agent@3.13.2':
-    resolution: {integrity: sha512-+0DTijUkeQaD/ux0npbsz2gI89UbEpgAQnNzBWDR3CywMkzPULOX2UhzfdQmHChxmUVgHzBdpOWg9ogAoAH0Xg==}
+  '@allurereport/plugin-agent@3.14.1':
+    resolution: {integrity: sha512-VAf/IHBfShN7QB1d5OitqteomsWNn9nkOOvwAK5bQpd7eSUBjoLpWhHE7bk2ZG+lRKqZJpZh1bR4g0kmcGnxVw==}
 
-  '@allurereport/plugin-allure2@3.13.2':
-    resolution: {integrity: sha512-Y5ImiCZtzAL1tDJvvR6O2SYYu+hBX/Rw8WTV0YZavIDMwmTiDmhq9QfHschNw7ffl3E2MBCORSKpaZkLgBPNLg==}
+  '@allurereport/plugin-allure2@3.14.1':
+    resolution: {integrity: sha512-6FTdkVTd9WdXhxBjXi4UPVQMwac2hjXP3sETKKa1d8uWYidG8Nj6K4hTr7B+oYzoO7N2BqlhyciWD7tMd0K12g==}
 
-  '@allurereport/plugin-api@3.13.2':
-    resolution: {integrity: sha512-RJey1z7HBob4WeEhS8nvaXBchINhkWQ2Fw7KNegV1KW1mCXPwMQg75+2oMhXa8XWeaibWdAyF8d8bS2wdnX8GQ==}
+  '@allurereport/plugin-api@3.14.1':
+    resolution: {integrity: sha512-ORw1f/AWV/iBawer7KIFH/tJXoEWup0MkkxevNk40APggIszkPqhT835o4/E9gK/nmakMkPeoQJmEPBuAImmaA==}
 
-  '@allurereport/plugin-awesome@3.13.2':
-    resolution: {integrity: sha512-tpaMTKUabMoSWjUzA6bpqjx0YtfwNB146NNnqiphgpBviec4MVhxKYm+3rI1w5smHWo/AkpyrRq41vkcR7uqgw==}
+  '@allurereport/plugin-awesome@3.14.1':
+    resolution: {integrity: sha512-tKWm/3Eim8SbgfCse1fwqlFpz+Y8yPkvtuZr7kwWbtM/GyNHQ2rdOsDH46AVOImFR31GC3MEMuEOiTH2RPtFqA==}
 
-  '@allurereport/plugin-classic@3.13.2':
-    resolution: {integrity: sha512-sV+cJRZRJ5LwA7iahsOEM3O/QLO5og3UgqI1EWIvoqUjI3IZtkX03q2Ut05J+pjOn9/jcY+8SQU/RDEMEplMdg==}
+  '@allurereport/plugin-classic@3.14.1':
+    resolution: {integrity: sha512-rSrdXcAcjqtQdTmuj5kdfnvrvUochCESqWpoM5xfBWjmBD6zPQdVqpym3Gvh6WsMffHu4vGe4Z7WR60qe/p2hQ==}
 
-  '@allurereport/plugin-csv@3.13.2':
-    resolution: {integrity: sha512-qMRcKISN0ZTBA0boj1n4VfYlgGFLtpHiU7qIpX9qoopmwsanx7M89VErQBhs2/O7O6S19cPD3a+D9d4lktkv5Q==}
+  '@allurereport/plugin-csv@3.14.1':
+    resolution: {integrity: sha512-qUdt6xuJyJ6Dii8YaWHmHReO/ip4xuZ0ZNGTFKniDroEGqyagD9ulsL8hHvOnQmBSMmYgaonw9KOCWQUfs2h5Q==}
 
-  '@allurereport/plugin-dashboard@3.13.2':
-    resolution: {integrity: sha512-rzYgI18i6FevCZ3wnQ8mUr74bM2o7n/qEc5248M3ansNZ4drF4ZBthRj5Zzj8Df3NcaHWLeyzufWCOsTq2RU4w==}
+  '@allurereport/plugin-dashboard@3.14.1':
+    resolution: {integrity: sha512-YAYuj4HaRLXJAF2jdRG01/TOuTeuFDWaJbmL1mqOPVsZXnF7yWljD7IDQXSCYSnY/0zQTQng9zHQab6B+/Sfjw==}
 
-  '@allurereport/plugin-jira@3.13.2':
-    resolution: {integrity: sha512-U0p1M2mugKlJFVZPVycVD8qbzuH4+m/JRO+m/+wkvJzNcgk3FmYPQeWVM9y4GpfGGipDITf9n6jX4HPcruEs3g==}
+  '@allurereport/plugin-jira@3.14.1':
+    resolution: {integrity: sha512-jqrobV+wY9vGBZeWgTLtt8YVb+tQI8oXNArZ9eW7hJ1ICnW6NfF11bP6QpTUAQPJZCiLKDyuMTAfyEF44fhhmw==}
 
-  '@allurereport/plugin-log@3.13.2':
-    resolution: {integrity: sha512-TX963XgfJCbmtToZs2ptcQL0EkvdH1wV5x9BuftGxIabU7vd+PnDF2MZQC82hV8HhczqB/NVKh0+27GvsXGUIA==}
+  '@allurereport/plugin-log@3.14.1':
+    resolution: {integrity: sha512-Pcwxk9aPxps0GS3/32FGmyFbfs3s667Z8WjKLD7yh/U3MJPTtzFL2/nT6imJ+4nc6DEDi37BVcvjfPYLk6g4YA==}
 
-  '@allurereport/plugin-progress@3.13.2':
-    resolution: {integrity: sha512-9sRPBFEiy49Ye6wvzvzugz7g16U/bPhqLounfHXoCrC2ZrZyWkosKiTdsfKPr/k64Sn+XUNloFkQAs3+mc1xGA==}
+  '@allurereport/plugin-progress@3.14.1':
+    resolution: {integrity: sha512-na1pSvjW/X25Qm+C8Y+OPD1cAPqgYJfJmx1valLGYrZy+Nb/42bKUTEhfAgleUjvFdFAcdDrNpZVPQX/6z1M0A==}
 
-  '@allurereport/plugin-server-reload@3.13.2':
-    resolution: {integrity: sha512-G81GmscOI69fX8sj7g+xXlUyyYL0u9OhFhu3LoGifg5c5/eClpcA8Zo9fZfvIyICb9o4XfT4jc7cIpUmrszuvg==}
+  '@allurereport/plugin-server-reload@3.14.1':
+    resolution: {integrity: sha512-BS/DY3++CkSO2rC+X0ODWpx4dT0mhVtQYgXDRNqR2rUt1u0OqhiAW//VyFAj/KWX+RTpTd0Jf/W0ymh156U/yQ==}
 
-  '@allurereport/plugin-slack@3.13.2':
-    resolution: {integrity: sha512-Y330qNzr6Db3EPYjDPq/7ulQilcm5OKyDdvXDei3uI6sNOaQXKB4VmT00dgFv48zUXjVFhE1SRxnuZeF8eeLCg==}
+  '@allurereport/plugin-slack@3.14.1':
+    resolution: {integrity: sha512-H+1VMQEkw0AssxEWniL0iood5gE+kBsoLQzjPrHxMAICLKyW8PvStSCwBdszDUqBazMd+nBnDs2YVBLlggjo1w==}
 
-  '@allurereport/plugin-testops@3.13.2':
-    resolution: {integrity: sha512-ze6EoDOf6sJugwSDJMcl8mBlqtgT3kDybcEK/yurv7SXUfSdc1wt40clyjtWN7qbXEHmn0rBQlh0pYgTwfrtXA==}
+  '@allurereport/plugin-testops@3.14.1':
+    resolution: {integrity: sha512-YGuuvWhS6cmzw7PnwJ8dRAWTr/msIjjnSf9mWDcvvqXJERYXEJ0xF9sgOuMv3s/4YcUc4R+ec3venhufAS5GXA==}
 
-  '@allurereport/plugin-testplan@3.13.2':
-    resolution: {integrity: sha512-y0HiCJwXc3bGKLyHxzxvb+Ta8iV4P6ePpyzsijWvJ3mdxQR5gbQYR2PZgpSKqso03YUp3Ds2mSwaF5reu2Mnxw==}
+  '@allurereport/plugin-testplan@3.14.1':
+    resolution: {integrity: sha512-89YO8nrwkt9TanUJ+bLZ7/satGJc4kUlSVbZE39l+EREmU4IMHmT3wRXgBMsDeStOqdUe7CbfWfdMVMsGOqVUg==}
 
-  '@allurereport/reader-api@3.13.2':
-    resolution: {integrity: sha512-YBIcZldCO7mDGfgCsBUz4RjhR3VXxY8lBQ68JWAt3kArJ7VI78lxKH/QvTdT7hS7S72jtCH9ImJ5OnmEaQsIlg==}
+  '@allurereport/reader-api@3.14.1':
+    resolution: {integrity: sha512-G+gf1VAxKwWX9/6knbjodjxpdlNHtcU633OS/lUPczVlQmY+wLPewpKbJg76l+v37zBkd2CwSYuCV3LqyFI/cA==}
 
-  '@allurereport/reader@3.13.2':
-    resolution: {integrity: sha512-G3Hnz38cZe0UhHxvTwKZ2BUVY/JyN4z7COyrRnJB9cfLIDX5+Kjx2Ntrm0Thq71xs5QRL4xpOKwNaJhTUq5noQ==}
+  '@allurereport/reader@3.14.1':
+    resolution: {integrity: sha512-/PdjfYfPe/uviz4HwZ2hKeesOa9ND8+kVVzzqH8xp//MiVB0DZJ4nUDFTlz3gMm/uesopW34iBsGQZf0ZEkn4g==}
 
-  '@allurereport/service@3.13.2':
-    resolution: {integrity: sha512-2qHgC6all81orFQP/qNIkri4Umim1UcBn698BBPognlzCGY7B7xHDzvdg9Sz8o8s75DLTNh6FAlXaq/7fDqufw==}
+  '@allurereport/service@3.14.1':
+    resolution: {integrity: sha512-/MMEJWbJj5jvT9IqNYkNQJINXdcwmHXzre1Jpfg9OH4bkngxzHZtE+1qsT5mXh0/UCXfrsM1td/1P3Tf23f0RA==}
 
-  '@allurereport/static-server@3.13.2':
-    resolution: {integrity: sha512-XAsxkRgh0B6LRC+7OdYrIYpV76DBQk/Bv6wzRTFZbb6Vv7l1u95INRQYxW5Py98oMsYuU0J/MaAVXIhMh2b8vA==}
+  '@allurereport/static-server@3.14.1':
+    resolution: {integrity: sha512-XRX1m6eG4hiMOC0xW49MgrCyz5PbNWaIpVDuIydi4IUyYoP7QAhMQe/nnTUSoxwweXrAR0lxrWRpfnw5Lumsfw==}
 
-  '@allurereport/summary@3.13.2':
-    resolution: {integrity: sha512-0SsvDhEQ4nSFpjd54Bs9RaYChuxFj+IWRHCFUCuKn1oJfjacMhljCiM3xDVyeQN4Fc3yxhAp7zHO5xezZFt4fA==}
+  '@allurereport/summary@3.14.1':
+    resolution: {integrity: sha512-5glzgH1BNpjG3fOjuvyQYJEn6uvhVOtKK1P04bI3h4uJxtXvj1LZJovpN0VCsAzIHcxSIiBEgQPCvT5XJ9JYbw==}
 
-  '@allurereport/web-awesome@3.13.2':
-    resolution: {integrity: sha512-lzWbwLcBfWbOMfcnF1vVu1K8v0jpR/fHU+j1TmkG8Z6KOLcwFazShBtgP/S00WhuktFxGN5w2C3MhRC+68IO1A==}
+  '@allurereport/web-awesome@3.14.1':
+    resolution: {integrity: sha512-socMLmQxE3lE4fCjs1p0bQdUx2wLfeO/ro4YFiVQJSS04XwX732rZX0qVlG/oJVgnqrZ8Cp0sC4UuWz9VEVL2w==}
 
-  '@allurereport/web-classic@3.13.2':
-    resolution: {integrity: sha512-Dm4kKtLtY8V7bRSD2DMyzovOOTFdBr8xJ+i9oaxoQcV9vk/kP7WtgngRjpRi7bafZKpqsL19wgsJhTSQPi/s7Q==}
+  '@allurereport/web-classic@3.14.1':
+    resolution: {integrity: sha512-gWIvWdWrbSdMDHgxt35Er2hPyFU8xBB1fzCBGOP/VLVFC9vG2JbWCo3hnywdG3J2lXjRKiFVECFU/9UrV/W4VQ==}
 
-  '@allurereport/web-commons@3.13.2':
-    resolution: {integrity: sha512-O8eVO5T5YLuLV/sJ55zwMKK3L62PoUqGHFgAXcGbUwwQEJMNIDhN3jQzM9JYAvjazKvfB/zwrx1Vk9dpPzZEAA==}
+  '@allurereport/web-commons@3.14.1':
+    resolution: {integrity: sha512-8Dq3fzM1s7RiVXNmshV8ceuWNb/lX/davGqT6UzLpOmjcugIxV7rNabn2Aa+z+ymYEb1V2LgN1BEN4RmC8wcwA==}
 
-  '@allurereport/web-components@3.13.2':
-    resolution: {integrity: sha512-edGoyH8EEpjoav+/WJjTN07FEoEUQ2Jm4RHeNQe97rNa/sWIP3nQYvw5nIzufSGCc76jq4pt+L5P3uc/6yMJFQ==}
+  '@allurereport/web-components@3.14.1':
+    resolution: {integrity: sha512-81pPo1+y+gqGZqNcp8sp1E+BqTaHew0oCr4WbG6s7QfMviHQQu8f/lFZv9qQHL0olFkNrgHc1Kgu0sectE+9Ag==}
 
-  '@allurereport/web-dashboard@3.13.2':
-    resolution: {integrity: sha512-5Vm7fe/ZGamHaWcQ7I3KCACWSlchxQFfU/jFjyfCP+N2w70A3q00ds4iuoxykCCHjVLuocaOK8dyH0fXhhlVkQ==}
+  '@allurereport/web-dashboard@3.14.1':
+    resolution: {integrity: sha512-XVNzFUgIPo7J2pHeIARrwZ8UU4YWfZn7pz8+h9FIfiagjk5tnwGc5p3n1TxixjAQfCaWDFf4Pv3obEV9NaF2Cw==}
 
-  '@allurereport/web-summary@3.13.2':
-    resolution: {integrity: sha512-lcYFYNnzvMTN91pZc8T00FarjU5HnMyUgxmR503DOtn+kZgKhh6RiH773K+aIzO/w7sLzzk6Hnc3PfZDsPh4pw==}
+  '@allurereport/web-summary@3.14.1':
+    resolution: {integrity: sha512-UlgMIC7TX/DGkYUaLclvVOVkHUy21g19F/JYEEcLUXUTg+IpxnIhIa250DclH2P3SCh/wnYPj5lVJ1KFeQiTnw==}
 
   '@babel/code-frame@7.29.7':
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
@@ -174,73 +174,73 @@ packages:
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
 
-  '@commitlint/cli@21.1.0':
-    resolution: {integrity: sha512-CVwY6TxGv5naEaWxBdgNHko1xgL95Mb4WcIqp9iik33H0ctVqRv6YtekCntayhEP0T/apuiGvHu5HcCwFuVxEA==}
+  '@commitlint/cli@21.2.0':
+    resolution: {integrity: sha512-4GLVIhUaT3c3GBlQ0GB80/5H3xXdn/Tgw4lrsuoOQVDu2wl4Xw0GuzSar8xZKSMv4H3xaKaQXmvH91GmdyYBZA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@commitlint/config-conventional@21.1.0':
-    resolution: {integrity: sha512-BIFl8xM+3SLy3jrblUC3wmQLCVbLty+++6o859BDCmybVrQdXmIWO+dlkGIbv/M2bBoC55wGuh0zGiw3TPjL1g==}
+  '@commitlint/config-conventional@21.2.0':
+    resolution: {integrity: sha512-Qf8WRDVcyVd14if6VTWenebxFbKnVnbzPUJjlzjkyJGeHK2xCGd63Dr1XZzj0plXKQb9P0BfOxoc1HVeCo2BWQ==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/config-validator@21.1.0':
-    resolution: {integrity: sha512-gHczt1xqQSwfNqBmOI3HjejtTljkiBEUneExMmTBLD0WwTC78lAqDvNMyydbySt3DhpH0F9oX7Vvuks6s5XPFw==}
+  '@commitlint/config-validator@21.2.0':
+    resolution: {integrity: sha512-t7AzNHAKeIdo/3NRGwzpufKHsKkPHmFs/56N2Fnsh0/r0rGtnQzTxk6vnFgjaGr4hdSQKNB50/KAhR9Yk4LJKA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/ensure@21.1.0':
-    resolution: {integrity: sha512-/S8Mo3Q1NtQUYDQjDmyQVPxfIwtnxq+guzMOkuGk8OSdwlzanm1WB9wDPIuuzlbMDDnBNbiAuBEUCcCNlfjrTQ==}
+  '@commitlint/ensure@21.2.0':
+    resolution: {integrity: sha512-76IF9vDNS13lAzEEik9eKwzt8f9hYhWiwVXZ2AnyLCz5/f511FsEQ3pw1X3/zSQpdRLQU7i5qDMVKyXi1GWjSg==}
     engines: {node: '>=22.12.0'}
 
   '@commitlint/execute-rule@21.0.1':
     resolution: {integrity: sha512-RifH+FmImozKBE6mozhF4K3r2RRKP7SMi/Q/zLCmExtp5e05lhHOUYqGBlFBAGNHaZxU/WYw1XuugYK9jQzqnA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/format@21.1.0':
-    resolution: {integrity: sha512-ySymqKYBfjNrQ5N4W/l1iF2ISW1W7Eu/Oi/wRxlri31N0yjNyzUyUzQwyuZLDzTXIlMs4IZ7hIOfAZx8lO18gA==}
+  '@commitlint/format@21.2.0':
+    resolution: {integrity: sha512-c4q64xaav2U83t7k7RyzJerBZurPer7FxUOY0RL5L/6CZijZ7K+s6HIBGIghj0ey1P2+seRX0J9XQYtDued6tg==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/is-ignored@21.1.0':
-    resolution: {integrity: sha512-RoRh1/YI+fYH+aid5lMQ2UD0vZ3p3Vf1KeUWT1ir3H/p/7T/6SFv1OiXLgLwUT8dP72EVWeEIyOfkiSWLZYVvw==}
+  '@commitlint/is-ignored@21.2.0':
+    resolution: {integrity: sha512-4/eB0vBN7L88O/oC4ajAEqi7j2ZfNgxl/+11RfAV9YosejZgDXhY2C9VcHnHJhOzPLoSy5P3Mg/46kqeyJfXKw==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/lint@21.1.0':
-    resolution: {integrity: sha512-0DbfVVUjAWBfixW6v7CXXWVxMcj6Ukf/oB7O8NAbouP3jxmqUaC4eVQphxl3B3M0ii3cCQiR3sRAYxICwU2gAA==}
+  '@commitlint/lint@21.2.0':
+    resolution: {integrity: sha512-ceO5dp9pLjEZ6y6qbq/uXWXDPykqqlTsyzoQ0NzecpisSJhK3kTy9qzQoPeJuWG/IMNdV1lO0RgmzqoAlSi1uw==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/load@21.1.0':
-    resolution: {integrity: sha512-juiClVEcoreNB0TNVkseO2EmNcpEs/Yhnmgbnm/hQAKBFRynKwIaoNIljXkx/3yvZcMO0EE8I2XOEI7d5KZG8Q==}
+  '@commitlint/load@21.2.0':
+    resolution: {integrity: sha512-RjlzWQqruRwIenJEfZtq7kG97co97nKoHpflE5YnF61tDLXxHPrdWImgzw6VL6MlFyaOcVlk74eBV8ZQmc3oIA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/message@21.0.2':
-    resolution: {integrity: sha512-5n4aqHGD/FNnom/D5L8i7cYtV+xjuXcBL832C3w9VglEsZzIsoHpJsvxzJ7cgiOsOdc/2jU4t5+7qMHh7GBX3g==}
+  '@commitlint/message@21.2.0':
+    resolution: {integrity: sha512-YxGoiXD/HXNXLJPrQwE5poXa+XH0CBEm+mdvbHQP0g6MV/dmJyUFCzPNzZbxL93GvZ70TmtTK0Z0/IBpAqHv8g==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/parse@21.1.0':
-    resolution: {integrity: sha512-HdAqbbjQS8eEtbR74Ysg2VNmbvAfeWLVYMkip/lHibNrtjRsC/97XAYN3/H5P0pEJtDfyTb3iLs8x6y0eu4OYA==}
+  '@commitlint/parse@21.2.0':
+    resolution: {integrity: sha512-QHWxG4d0PLTF634/AdyZ0MQS+CLn5YOuJlCFhMMlSGKFxzYGUetkHBj18xgBD+6fVzUrA2lrCdi/vlS2f/oYXg==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/read@21.1.0':
-    resolution: {integrity: sha512-ID7m79aw8d0dMlxuXHD2QGxEX3Fhl/mUPA80WwEW5VgeOpUHNahhwWJefDdoBDVZcDfbHuf429NrcK0gxQsQjA==}
+  '@commitlint/read@21.2.0':
+    resolution: {integrity: sha512-ELx8Ovh/JoAw5lpvDgxc6Y0We9skf2IPI2RFN+gnYgDGjRdMSF8zeodxhZmcclLWzfUIF7hXLOa8gOlllYcvBA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/resolve-extends@21.1.0':
-    resolution: {integrity: sha512-SANYkxJDfMl3TvnyALWHEaiF5nc6FFaOnh7VvfxjT4X2vD4i2gVHhmfMm1fsrBwDRX98/XyM1XDo5sAd/KXcyQ==}
+  '@commitlint/resolve-extends@21.2.0':
+    resolution: {integrity: sha512-4O/1j51+79Wth9s/MGxt/5gs0XYLDgNlYpltQfhAvLE0itusLKs9zruxbiNg1oOkmkb9L9L4USYGjEj7n87NxA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/rules@21.1.0':
-    resolution: {integrity: sha512-fOPEYSmKn1ZJptjLmCEjJfYqz0PUYr8ng6VY2ZW26sB7KtENR90CmAXHEmScBbOIZip+d/+OwqK12DFBuHTqsQ==}
+  '@commitlint/rules@21.2.0':
+    resolution: {integrity: sha512-C2yXMNpiB8ETZKfx5JD8+ExgF8vTU1VQMKPSUUYwqKpw9oJWQBrlXBpdU038mj2WPjof7o9UzFpmTyBeGMZwZg==}
     engines: {node: '>=22.12.0'}
 
   '@commitlint/to-lines@21.0.1':
     resolution: {integrity: sha512-bd1BFII7p1EQZre9Kaj+kKaMFP3cFCdt21K7DItVux9XP5WjLgJ0/Uy1pJJh9aPwVJ6SKg62PxqlZaHI8hQAXw==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/top-level@21.0.2':
-    resolution: {integrity: sha512-s9KKM+e+mXgFeIh4n7KmOGAVT3mkJ3Fp1bBYHIK5pjeUwlEMzp/tZfb5u0Poa680AsQTXMEMRxZi1vQ9m2X5ug==}
+  '@commitlint/top-level@21.2.0':
+    resolution: {integrity: sha512-Y5gmQ+KxzqCrBFJfLvFEPvvwD3LDiNZoTT2yeFBm96M8qhmqSzQc5DvX3rheAaAMjyIvMXOCLS/mWfdpONsjyQ==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/types@21.1.0':
-    resolution: {integrity: sha512-YodnnnH1Cp+08nP8HGNJAIuB6L3/vdCTHVRTfF8Ik/wRCLOTsU9zwv3yO1cSPQRDa9CLYtE+UJ2K67r7CwMSFw==}
+  '@commitlint/types@21.2.0':
+    resolution: {integrity: sha512-7zVFCDB2reMvJH5dmbKnOQPjZEvjdJTH8jc0U/PIPU1r3/+vf5pD1HlfitV2MWsWXrvu7u39iY1lyLUPOaN0Gw==}
     engines: {node: '>=22.12.0'}
 
   '@conventional-changelog/git-client@2.7.0':
@@ -255,161 +255,165 @@ packages:
       conventional-commits-parser:
         optional: true
 
+  '@conventional-changelog/template@1.2.1':
+    resolution: {integrity: sha512-TzlTVpKPjaqW6qOYjQcYUDuGsLCNsvFHVBXkYGTAnf5V37jCWrE5haKNXzz0WZUtVHjrpV76L1buANjwXMfT8w==}
+    engines: {node: '>=22'}
+
   '@epic-web/invariant@1.0.0':
     resolution: {integrity: sha512-lrTPqgvfFQtR/eY/qkIzp98OGdNJu0m5ji3q/nJI8v3SXkRKEnWiOxMmbvcSoAIzv/cGiuvRy57k4suKQSAdwA==}
 
-  '@esbuild/aix-ppc64@0.28.0':
-    resolution: {integrity: sha512-lhRUCeuOyJQURhTxl4WkpFTjIsbDayJHih5kZC1giwE+MhIzAb7mEsQMqMf18rHLsrb5qI1tafG20mLxEWcWlA==}
+  '@esbuild/aix-ppc64@0.28.1':
+    resolution: {integrity: sha512-Svl7tq8k/08+p6CXPpRjQ1fKX+1odH/BQbb48fV6fj3CWHhsoIOoY87w1oHXm0qEpkIK3ZfVgp0hed3XBXzXMQ==}
     engines: {node: '>=18'}
     cpu: [ppc64]
     os: [aix]
 
-  '@esbuild/android-arm64@0.28.0':
-    resolution: {integrity: sha512-+WzIXQOSaGs33tLEgYPYe/yQHf0WTU0X42Jca3y8NWMbUVhp7rUnw+vAsRC/QiDrdD31IszMrZy+qwPOPjd+rw==}
+  '@esbuild/android-arm64@0.28.1':
+    resolution: {integrity: sha512-34EGEbCIAgosYz6goLcopX6Mo7NyGv9tfwEM2/7Ce2VcVRk568iSvniGWcUXIy7wEDR1wzolcxcriFVrWYcwBg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [android]
 
-  '@esbuild/android-arm@0.28.0':
-    resolution: {integrity: sha512-wqh0ByljabXLKHeWXYLqoJ5jKC4XBaw6Hk08OfMrCRd2nP2ZQ5eleDZC41XHyCNgktBGYMbqnrJKq/K/lzPMSQ==}
+  '@esbuild/android-arm@0.28.1':
+    resolution: {integrity: sha512-0k2F129Xdio1TdJfzJ8sy1Q47vUD2NnwdhiAf7drUN1EBTfPf4hsFCtmMgu/6m8JSzsBrlmVjudMBQqOfG8usQ==}
     engines: {node: '>=18'}
     cpu: [arm]
     os: [android]
 
-  '@esbuild/android-x64@0.28.0':
-    resolution: {integrity: sha512-+VJggoaKhk2VNNqVL7f6S189UzShHC/mR9EE8rDdSkdpN0KflSwWY/gWjDrNxxisg8Fp1ZCD9jLMo4m0OUfeUA==}
+  '@esbuild/android-x64@0.28.1':
+    resolution: {integrity: sha512-dbwY7ltSMDWsRatcRpCnES4F+im88OCUgGZjy52shC7GqHRE/cYlxNbB4Z4UpJswpcc4Qxd2oE/ufM0p61IKng==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [android]
 
-  '@esbuild/darwin-arm64@0.28.0':
-    resolution: {integrity: sha512-0T+A9WZm+bZ84nZBtk1ckYsOvyA3x7e2Acj1KdVfV4/2tdG4fzUp91YHx+GArWLtwqp77pBXVCPn2We7Letr0Q==}
+  '@esbuild/darwin-arm64@0.28.1':
+    resolution: {integrity: sha512-TZbWkQY7kvTAXbXUT7uVACR5cMHsDiSz9z7ZKAX/RTq/WJEk3QyRr0wZpNhBDX+/0CtdqUIJlOiodQcta6tY3Q==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [darwin]
 
-  '@esbuild/darwin-x64@0.28.0':
-    resolution: {integrity: sha512-fyzLm/DLDl/84OCfp2f/XQ4flmORsjU7VKt8HLjvIXChJoFFOIL6pLJPH4Yhd1n1gGFF9mPwtlN5Wf82DZs+LQ==}
+  '@esbuild/darwin-x64@0.28.1':
+    resolution: {integrity: sha512-zfdzgK9ACBNZLI/CyHTOx81SyNbM6YXn7rxSgX97VjyiPl9W1i4Ka4fgKECEoFCKGpvBj5qArWIGgQjOwkgskQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [darwin]
 
-  '@esbuild/freebsd-arm64@0.28.0':
-    resolution: {integrity: sha512-l9GeW5UZBT9k9brBYI+0WDffcRxgHQD8ShN2Ur4xWq/NFzUKm3k5lsH4PdaRgb2w7mI9u61nr2gI2mLI27Nh3Q==}
+  '@esbuild/freebsd-arm64@0.28.1':
+    resolution: {integrity: sha512-wG2EA8ENdEI0qhkSZMjfqrdY+ziCYCPMmtZjjIwOmXFjmyzEHn+UUxk5of+SYsjtfs3VpnlC7QLzSI5hY/rOAw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [freebsd]
 
-  '@esbuild/freebsd-x64@0.28.0':
-    resolution: {integrity: sha512-BXoQai/A0wPO6Es3yFJ7APCiKGc1tdAEOgeTNy3SsB491S3aHn4S4r3e976eUnPdU+NbdtmBuLncYir2tMU9Nw==}
+  '@esbuild/freebsd-x64@0.28.1':
+    resolution: {integrity: sha512-i7dZ9vQgnvSCzi/rYCXNgtF/U+eKZNJBzu3eTQbRgHnM7tNSizLOkRFAl3qzVc/Op/u5YkHHa4pf/3DOYHthLQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [freebsd]
 
-  '@esbuild/linux-arm64@0.28.0':
-    resolution: {integrity: sha512-RVyzfb3FWsGA55n6WY0MEIEPURL1FcbhFE6BffZEMEekfCzCIMtB5yyDcFnVbTnwk+CLAgTujmV/Lgvih56W+A==}
+  '@esbuild/linux-arm64@0.28.1':
+    resolution: {integrity: sha512-yHs+0uc8+nvEAfAfxrWQKK5peSNzBc4PegcMO0EJ2hT71uA7vB8Ihg2e77R2P7SG5uYjPbHlLLmve4LLLRCf0g==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
 
-  '@esbuild/linux-arm@0.28.0':
-    resolution: {integrity: sha512-CjaaREJagqJp7iTaNQjjidaNbCKYcd4IDkzbwwxtSvjI7NZm79qiHc8HqciMddQ6CKvJT6aBd8lO9kN/ZudLlw==}
+  '@esbuild/linux-arm@0.28.1':
+    resolution: {integrity: sha512-qVXBOHQS+d5Y722GwJzJUtOLlX7km3CraOaGormF1pDtPd2C/l1SHRPgjLunLGe51Sh5YYWKMFDyV4SxgMQYTQ==}
     engines: {node: '>=18'}
     cpu: [arm]
     os: [linux]
 
-  '@esbuild/linux-ia32@0.28.0':
-    resolution: {integrity: sha512-KBnSTt1kxl9x70q+ydterVdl+Cn0H18ngRMRCEQfrbqdUuntQQ0LoMZv47uB97NljZFzY6HcfqEZ2SAyIUTQBQ==}
+  '@esbuild/linux-ia32@0.28.1':
+    resolution: {integrity: sha512-d1z4ZuP0ajrfz/FhGT4vv278rX8KnPPJx8i5+AtK7TYbx9Le9F1hyzurZpkEyjkGa9dUGhQow4C1NmeGvqxN2w==}
     engines: {node: '>=18'}
     cpu: [ia32]
     os: [linux]
 
-  '@esbuild/linux-loong64@0.28.0':
-    resolution: {integrity: sha512-zpSlUce1mnxzgBADvxKXX5sl8aYQHo2ezvMNI8I0lbblJtp8V4odlm3Yzlj7gPyt3T8ReksE6bK+pT3WD+aJRg==}
+  '@esbuild/linux-loong64@0.28.1':
+    resolution: {integrity: sha512-M5sRjUVZrkm1OAPR3dlOYzNmN+loZKGVi1VUQGrwuqLcbR6qeAz+famMhjASeH3YVKvZz+zT1jlh/keC3Rj/lg==}
     engines: {node: '>=18'}
     cpu: [loong64]
     os: [linux]
 
-  '@esbuild/linux-mips64el@0.28.0':
-    resolution: {integrity: sha512-2jIfP6mmjkdmeTlsX/9vmdmhBmKADrWqN7zcdtHIeNSCH1SqIoNI63cYsjQR8J+wGa4Y5izRcSHSm8K3QWmk3w==}
+  '@esbuild/linux-mips64el@0.28.1':
+    resolution: {integrity: sha512-mRObBZeHh2OxcBFPWE/FjylkRgZdYuiTR3vaTozquCGOH14iP9oN4x4Ge81CoIDYQrXmIxpFumJBu5MtZpnQJQ==}
     engines: {node: '>=18'}
     cpu: [mips64el]
     os: [linux]
 
-  '@esbuild/linux-ppc64@0.28.0':
-    resolution: {integrity: sha512-bc0FE9wWeC0WBm49IQMPSPILRocGTQt3j5KPCA8os6VprfuJ7KD+5PzESSrJ6GmPIPJK965ZJHTUlSA6GNYEhg==}
+  '@esbuild/linux-ppc64@0.28.1':
+    resolution: {integrity: sha512-slScBsMAb3GFDcdrCgLwZtPYRoH2H/youv10QiZyRjmsP48fznoveWytSgCI/R0ZcUgpc0ZhIUEx6LHts8yrfQ==}
     engines: {node: '>=18'}
     cpu: [ppc64]
     os: [linux]
 
-  '@esbuild/linux-riscv64@0.28.0':
-    resolution: {integrity: sha512-SQPZOwoTTT/HXFXQJG/vBX8sOFagGqvZyXcgLA3NhIqcBv1BJU1d46c0rGcrij2B56Z2rNiSLaZOYW5cUk7yLQ==}
+  '@esbuild/linux-riscv64@0.28.1':
+    resolution: {integrity: sha512-kw0owk1o0GFETUJyW0jc0G4Yzs0BHZn0JDZ8JRT088vjJYX777BAs1fDGxAC+q831qOs2DTC96mNsG2opdfyyQ==}
     engines: {node: '>=18'}
     cpu: [riscv64]
     os: [linux]
 
-  '@esbuild/linux-s390x@0.28.0':
-    resolution: {integrity: sha512-SCfR0HN8CEEjnYnySJTd2cw0k9OHB/YFzt5zgJEwa+wL/T/raGWYMBqwDNAC6dqFKmJYZoQBRfHjgwLHGSrn3Q==}
+  '@esbuild/linux-s390x@0.28.1':
+    resolution: {integrity: sha512-/lAIjX8aYFRByhh6L5rYtPEDRqa9de/4V/juOXcta5frjvzXO4/sqEtyytse0g3zZFuWu5cDN0MkLz2qRDD2Ag==}
     engines: {node: '>=18'}
     cpu: [s390x]
     os: [linux]
 
-  '@esbuild/linux-x64@0.28.0':
-    resolution: {integrity: sha512-us0dSb9iFxIi8srnpl931Nvs65it/Jd2a2K3qs7fz2WfGPHqzfzZTfec7oxZJRNPXPnNYZtanmRc4AL/JwVzHQ==}
+  '@esbuild/linux-x64@0.28.1':
+    resolution: {integrity: sha512-u/anNYF2mmVOEDwLtnQ1wOr3EZ9sTNGLWrsYGYwHWzGA3Si84IOkHXlbWTD1NB+9/1lcnweYKO54uhxZydNzfA==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
 
-  '@esbuild/netbsd-arm64@0.28.0':
-    resolution: {integrity: sha512-CR/RYotgtCKwtftMwJlUU7xCVNg3lMYZ0RzTmAHSfLCXw3NtZtNpswLEj/Kkf6kEL3Gw+BpOekRX0BYCtklhUw==}
+  '@esbuild/netbsd-arm64@0.28.1':
+    resolution: {integrity: sha512-oks0DYbLwWMmaakTsCb+zL4E+aHRVLom9IJZOAthMQEPiQmydXHkziYEsGYRx0uNV/IjEKGAV941JzH02pflqw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [netbsd]
 
-  '@esbuild/netbsd-x64@0.28.0':
-    resolution: {integrity: sha512-nU1yhmYutL+fQ71Kxnhg8uEOdC0pwEW9entHykTgEbna2pw2dkbFSMeqjjyHZoCmt8SBkOSvV+yNmm94aUrrqw==}
+  '@esbuild/netbsd-x64@0.28.1':
+    resolution: {integrity: sha512-aeL6lAnN89Hz43Mlh1G8ARasbuoYvSITDEx0tHh5b7jJnHcssqgjy9Yx430GDpmCa6OyrKoS0aNRjKundRizGg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [netbsd]
 
-  '@esbuild/openbsd-arm64@0.28.0':
-    resolution: {integrity: sha512-cXb5vApOsRsxsEl4mcZ1XY3D4DzcoMxR/nnc4IyqYs0rTI8ZKmW6kyyg+11Z8yvgMfAEldKzP7AdP64HnSC/6g==}
+  '@esbuild/openbsd-arm64@0.28.1':
+    resolution: {integrity: sha512-MEFJe5C3R8pwXdZ5Y21oo6m7ePiS0d9pWucn99O/wvyJZChoIQKrQDxKrGeW8F5+T0okTHesAmDeiHDTIq0V/Q==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [openbsd]
 
-  '@esbuild/openbsd-x64@0.28.0':
-    resolution: {integrity: sha512-8wZM2qqtv9UP3mzy7HiGYNH/zjTA355mpeuA+859TyR+e+Tc08IHYpLJuMsfpDJwoLo1ikIJI8jC3GFjnRClzA==}
+  '@esbuild/openbsd-x64@0.28.1':
+    resolution: {integrity: sha512-i/ZLIOafE0Z8cI/XANJAixoJL/uRAoS2xOA3rb0xN+KK0K177cMAsQYkzHtBrtMXAKuAc7HGgcWiZ/sRC1Nxgw==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [openbsd]
 
-  '@esbuild/openharmony-arm64@0.28.0':
-    resolution: {integrity: sha512-FLGfyizszcef5C3YtoyQDACyg95+dndv79i2EekILBofh5wpCa1KuBqOWKrEHZg3zrL3t5ouE5jgr94vA+Wb2w==}
+  '@esbuild/openharmony-arm64@0.28.1':
+    resolution: {integrity: sha512-ge+Z7EXFNt2BO1oAMsVpiQ8EwndV9i1xXerAeTIK7AtPs3bKFXQM7nlRxDSIUIMeueR1CNXxqztLzdNeReKBJg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [openharmony]
 
-  '@esbuild/sunos-x64@0.28.0':
-    resolution: {integrity: sha512-1ZgjUoEdHZZl/YlV76TSCz9Hqj9h9YmMGAgAPYd+q4SicWNX3G5GCyx9uhQWSLcbvPW8Ni7lj4gDa1T40akdlw==}
+  '@esbuild/sunos-x64@0.28.1':
+    resolution: {integrity: sha512-BEjgtECkL3vY+SaSQ6nzVfiALUeFxpawyp8Jmf5PtYhf1Ug40N1h/hxlhts+f1FvSvarEigdxS3BlSMI2PJLcQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [sunos]
 
-  '@esbuild/win32-arm64@0.28.0':
-    resolution: {integrity: sha512-Q9StnDmQ/enxnpxCCLSg0oo4+34B9TdXpuyPeTedN/6+iXBJ4J+zwfQI28u/Jl40nOYAxGoNi7mFP40RUtkmUA==}
+  '@esbuild/win32-arm64@0.28.1':
+    resolution: {integrity: sha512-lCv9eK/H6ZJWbE7bh2nw54CZ9M2nupBxJcTsdk/QQnWkdSjKGuxmmH8/GWrlT1eMmZfn4dGcCjRte397WqfQXA==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [win32]
 
-  '@esbuild/win32-ia32@0.28.0':
-    resolution: {integrity: sha512-zF3ag/gfiCe6U2iczcRzSYJKH1DCI+ByzSENHlM2FcDbEeo5Zd2C86Aq0tKUYAJJ1obRP84ymxIAksZUcdztHA==}
+  '@esbuild/win32-ia32@0.28.1':
+    resolution: {integrity: sha512-zvb/mB2bSCoJOpoCBgYKKpX6YM6mJBlBUVUtVj41DlZJVEB6/0CKlRYxP5wWl1C1ILiCoAU5wZZ4q1P3qeS6Eg==}
     engines: {node: '>=18'}
     cpu: [ia32]
     os: [win32]
 
-  '@esbuild/win32-x64@0.28.0':
-    resolution: {integrity: sha512-pEl1bO9mfAmIC+tW5btTmrKaujg3zGtUmWNdCw/xs70FBjwAL3o9OEKNHvNmnyylD6ubxUERiEhdsL0xBQ9efw==}
+  '@esbuild/win32-x64@0.28.1':
+    resolution: {integrity: sha512-bm4Mowrv+GXMlpWX++EcXw/iLyd1o3+bJkC2DkWXYVvgZCqD/bSj9ctZeAMC3cIxgjRVR2Dufaiu4YPxr5gW1A==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
@@ -615,6 +619,10 @@ packages:
     resolution: {integrity: sha512-KxXvfapcixpz6rVEB6HPjOUZT22yN6v0vI0urQSk1L8MlEWPDFCZkhw2xmkyoTGYeFw7tWTZd7e3lVzRZRN/EA==}
     engines: {node: '>=18'}
 
+  '@simple-libs/stream-utils@2.0.0':
+    resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
+    engines: {node: '>=22'}
+
   '@types/d3-color@3.1.3':
     resolution: {integrity: sha512-iO90scth9WAbmgv7ogoq57O9YpKmFBbmoEoCHDB2xMBY0+/KVrqAaCDyCE16dUspeOvIxFFRI+0sEtqDqy2b4A==}
 
@@ -663,69 +671,69 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@26.0.1':
-    resolution: {integrity: sha512-fc3KiUoBt6kie0N9bIW3E47vZsuaMf0PM2AaUpLCLT0s/LvX1nxAim6Fc049cNxODPpGm6qRAuUOB86SkRuPQw==}
+  '@types/node@26.1.0':
+    resolution: {integrity: sha512-O0A1G3xPGy4w7AgQdAQYUlQ+BKk2Oovw8eRpofyp5KdBZULnbe+WqaOVNrm705SHphCiG4XHsACrSmPu1f+Kgw==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
 
-  '@typescript-eslint/eslint-plugin@8.62.0':
-    resolution: {integrity: sha512-o+mpz7EYiMzXoySXiKmzlabIvTVqUuK5yLrAedRPRDA0IpPFMUV1IXt6OqljIxX/kumN6EjUYp41Hqelh6p/Dw==}
+  '@typescript-eslint/eslint-plugin@8.62.1':
+    resolution: {integrity: sha512-4EQM77WgVNxj7OkL/5b/D/xZsw00G577+UriYTC7JF5opcF3T2AuoeY7ueLaZgSVjSgCS6yOAJB5bRGLPSJUzA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      '@typescript-eslint/parser': ^8.62.0
+      '@typescript-eslint/parser': ^8.62.1
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/parser@8.62.0':
-    resolution: {integrity: sha512-dzHeT2gySzZtLDsuqxU9AkYgIsQoHAHtRBpOqM+Ofzx1Bwrd2RcCjQJ+6iQbsHOIR6NS33bF2W1k3blN1zLDrA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/project-service@8.62.0':
-    resolution: {integrity: sha512-wexnCqiTg7BOGtbLDftYpRWlmLq4xfoMd7BKFR6Y75sZS3QmRKLdN3yWLhmIYgqMmP/OXWpj3H8odkb5nGURCQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/scope-manager@8.62.0':
-    resolution: {integrity: sha512-1lX38kNxXIRb8mEc3lbq5mdHq1Pf2+U0nFU65KfT18mtPxxl0fvjuEE92mHuXPuCtElJhOrddOpyMlM3Z0umEA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/tsconfig-utils@8.62.0':
-    resolution: {integrity: sha512-y2GAdB6ykaXUvuspbYnizQc4oDDz0Tz/Yc7iWrXf9mx8vm/L/0vLHCe0tS2boG96Zy+DivnVDQ9ZUEWoHqqx1g==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/type-utils@8.62.0':
-    resolution: {integrity: sha512-+g5O3j0w2ldzC86Pv6fvbO/xhAonbJFIdf/MKQ1d30gndlsVzUOE83ldfSE15Qrl9fhFjK6AovHs5Wpp6vx86w==}
+  '@typescript-eslint/parser@8.62.1':
+    resolution: {integrity: sha512-sPhE4iHuJDSvoAiec+Ro8JyXw8f0ql13HFR82P99nCm9GwTEKG0KYLvDe6REk8BCXuit6vJAv/Yxg5ABaNS2rA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/types@8.62.0':
-    resolution: {integrity: sha512-KvAclkktORPvM54TgLgA4z9HIV1M8zOgw9ZVNXl9f/8dLYfXYX1wkMXP7qmabpijQRV5bHJLOmoyGQbLMaUYeg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/typescript-estree@8.62.0':
-    resolution: {integrity: sha512-+hVbNxtW64pIcZWDPGbyaKF7vp2IBTVY5ma1blwwksrjdsbdqqEKvJWMGbBofei4F6Dovx1M0RJgoFeNu2279A==}
+  '@typescript-eslint/project-service@8.62.1':
+    resolution: {integrity: sha512-yQ3RgY5RkSBpsNS1Bx/JQEcA24FOSdfGktoyprAr5u18390UQdtVcfnEv4nIrIshNnavlVyZBKxQwT1fIAE6cg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/utils@8.62.0':
-    resolution: {integrity: sha512-82r66fi9zYwZ+mTq3vKgwjbZ1PVk/DJzrXFLpG6RnBbdvH8TEGVHIs9H4d2drhkOzf0syZuD/OZvvlu6GDbP4g==}
+  '@typescript-eslint/scope-manager@8.62.1':
+    resolution: {integrity: sha512-r4d249KbQ1SFdpeStvob8Ih6aPPIzfqllPVOtvhve6ZcpuVcYo5/7zUWckKpHE7StASX4kTKZTLf0WQm/wPkcg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/tsconfig-utils@8.62.1':
+    resolution: {integrity: sha512-xadytJqX9vJVQ2fdQjkcIVigwaOJNWkpjdLt6cEQ+xPnrI1fkp+/jZE/I97k9KUjqtpd25i0HeyZf3T6dutv2g==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/type-utils@8.62.1':
+    resolution: {integrity: sha512-aXM5xlqXiTxPibXB93cLAURfT3rlizf7uMXISCXy66Isr/9hISJx3yDsKl0L7lKa51b8JpFuNKby0/O0pEm9jg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/visitor-keys@8.62.0':
-    resolution: {integrity: sha512-CY3uyFSRbcQv3nnSv8S0+lDftMVz6P963PoRlxrV7ew/Md564g9ut60PYzdLM5qW4jFn93GBF+Soi90ISAN+GQ==}
+  '@typescript-eslint/types@8.62.1':
+    resolution: {integrity: sha512-ooCzJFaf+Hg+uG6fA3NRFGuFjlfNlDhBthbv4ZPU/0elCAFUfnyXUvf/WOpHz/jYwSmvU2GkR2LtyUfy1AxZ1Q==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/typescript-estree@8.62.1':
+    resolution: {integrity: sha512-xMcW9oP9u7fAMXYs9A65CVmtLQe2r//oXINHfi8HV+oiqhih17sbLdhXr4540YWlgpDKQdY854OL5ZrdCiQsAA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/utils@8.62.1':
+    resolution: {integrity: sha512-sHtbPfuKNZCG+ih8SyjjucqRntSVmp8XgL5u6o9mAhiSn8ds5o/M/XdM0abweme2Tln3szOstOrZ9OXitvPh0g==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/visitor-keys@8.62.1':
+    resolution: {integrity: sha512-4g3BLxfdTMy8iZG0MaBkadnlRrCJ74cQiFbyEVMrkwIoqdyaXXQM22cotDvrl4x28wgIZ9rEJRoM+mmhSJpJ1g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   abort-controller@3.0.0:
@@ -742,8 +750,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  adm-zip@0.5.17:
-    resolution: {integrity: sha512-+Ut8d9LLqwEvHHJl1+PIHqoyDxFgVN847JTVM3Izi3xHDWPE4UtzzXysMZQs64DMcrJfBeS/uoEP4AD3HQHnQQ==}
+  adm-zip@0.5.18:
+    resolution: {integrity: sha512-ufJnssQGbxzLNS1Ho9bCtX4rQKCCvoVuDLHoJyc3F9dOGDB4BkWs2Ci0kv53lqocAEQ/Cbi+I2XCsNYGqVYqng==}
     engines: {node: '>=12.0'}
 
   agent-base@6.0.2:
@@ -769,8 +777,8 @@ packages:
     peerDependencies:
       '@playwright/test': '>=1.53.0'
 
-  allure@3.13.2:
-    resolution: {integrity: sha512-eMu+DhfshOUyH1E86qRdSE0DZqAczgj8prJwBgzzR5EcmY+fZCuxcBrpTRz8koOzLAvvpGF7rTErggWHMt7MRw==}
+  allure@3.14.1:
+    resolution: {integrity: sha512-Bcc6oSfHsJbNh7Pw7iK2SEh+pHtD7q8sT9oJH1oXJpSPzl0A0GyaM4b49fv/zFAyUZteNIjoUYZHMl5AGCiNwA==}
     hasBin: true
 
   ansi-escapes@7.3.0:
@@ -795,9 +803,6 @@ packages:
 
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
-
-  array-ify@1.0.0:
-    resolution: {integrity: sha512-c5AMf34bKdvPhQ7tBGhqkgKNUzMr4WUs+WDtC2ZUGOUncbxKMTvqxYctiseW3+L4bA8ec+GcZ6/A/FW4m8ukng==}
 
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
@@ -863,24 +868,26 @@ packages:
     resolution: {integrity: sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==}
     engines: {node: '>= 0.8'}
 
-  compare-func@2.0.0:
-    resolution: {integrity: sha512-zHig5N+tPWARooBnb0Zx1MFcdfpyJrfTJ3Y5L+IFvUm8rM74hHz66z0gw0x4tijh5CorKkKUCnW82R2vmpeCRA==}
-
   compress-commons@7.0.1:
     resolution: {integrity: sha512-g0S8KAD8qf4+V//pr3BfB1aBnARLXNz2Gx+jmHU0LEriUuoQUOPOulVquHKTJ8+EAIIO7fhseNDr9wK5Q9FKBQ==}
     engines: {node: '>=18'}
 
-  conventional-changelog-angular@8.3.1:
-    resolution: {integrity: sha512-6gfI3otXK5Ph5DfCOI1dblr+kN3FAm5a97hYoQkqNZxOaYa5WKfXH+AnpsmS+iUH2mgVC2Cg2Qw9m5OKcmNrIg==}
-    engines: {node: '>=18'}
+  conventional-changelog-angular@9.2.1:
+    resolution: {integrity: sha512-oWSL6ZhnXbYraOFTK3PgRAQJ8fADDAEv5K6AdeyQPLvjFmhG8+ejL0jZZp/R7vTmGJaBvZEE+sE7dB4bCv7sAw==}
+    engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@9.3.1:
-    resolution: {integrity: sha512-dTYtpIacRpcZgrvBYvBfArMmK2xvIpv2TaxM0/ZI5CBtNUzvF2x0t15HsbRABWprS6UPmvj+PzHVjSx4qAVKyw==}
-    engines: {node: '>=18'}
+  conventional-changelog-conventionalcommits@10.2.1:
+    resolution: {integrity: sha512-n4Kr1HFMTf3iMbES0TMxKIcYtUUv4rKqyQQp2JwfOEfFCOfGT3Tq4mCyJ8S9/YPyWhydjfKrrvnyl+gCjA+mJQ==}
+    engines: {node: '>=22'}
 
   conventional-commits-parser@6.4.0:
     resolution: {integrity: sha512-tvRg7FIBNlyPzjdG8wWRlPHQJJHI7DylhtRGeU9Lq+JuoPh5BKpPRX83ZdLrvXuOSu5Eo/e7SzOQhU4Hd2Miuw==}
     engines: {node: '>=18'}
+    hasBin: true
+
+  conventional-commits-parser@7.0.1:
+    resolution: {integrity: sha512-6VtskFpPsNkGVk/TY2RnV/MEdKfvCPBtQZN9x8jh9+k5RWBQ+tiaWn5UFCzTr0Dd88iKx7xghxbjBRp5uIzp3g==}
+    engines: {node: '>=22'}
     hasBin: true
 
   cosmiconfig-typescript-loader@6.3.0:
@@ -1068,10 +1075,6 @@ packages:
   dompurify@3.4.11:
     resolution: {integrity: sha512-zhlUV12GsaRzMsf9q5M254YhA4+VuF0fG+QFqu6aYpoGlKtz+w8//jBcGVYBgQkR5GHjUomejY84AV+/uPbWdw==}
 
-  dot-prop@5.3.0:
-    resolution: {integrity: sha512-QM8q3zDe58hqUqjraQOmzZ1LIH9SWQJTlEKCH4kJ2oQvLZk7RbQXvtDM2XEq3fwkV9CCvvH4LA0AV+ogFsBM2Q==}
-    engines: {node: '>=8'}
-
   dotenv@17.4.2:
     resolution: {integrity: sha512-nI4U3TottKAcAD9LLud4Cb7b2QztQMUEfHbvhTH09bqXTxnSie8WnjPALV/WMCrJZ6UV/qHJ6L03OqO3LcdYZw==}
     engines: {node: '>=12'}
@@ -1120,8 +1123,8 @@ packages:
   es-toolkit@1.49.0:
     resolution: {integrity: sha512-G5iZ6Pc/FNRY/soKZHC+TxGDD83rHUDXxzaWhGCX44vAv/tMs56WMusnm/KMNK+luUPsgA9U28cGr4RDlSzL2g==}
 
-  esbuild@0.28.0:
-    resolution: {integrity: sha512-sNR9MHpXSUV/XB4zmsFKN+QgVG82Cc7+/aaxJ8Adi8hyOac+EXptIp45QBPaVyX3N70664wRbTcLTOemCAnyqw==}
+  esbuild@0.28.1:
+    resolution: {integrity: sha512-HrJrvZv5ayxBzPfwphOoNzkzOIIlifzk0KJrGK2c8R4+LKpMtpYLQeUdjnwjWv/LZlkH2laZk+4w78pi99D4Vw==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -1195,11 +1198,11 @@ packages:
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
 
-  fast-uri@3.1.2:
-    resolution: {integrity: sha512-rVjf7ArG3LTk+FS6Yw81V1DLuZl1bRbNrev6Tmd/9RaroeeRRJhAt7jg/6YFxbvAQXUCavSoZhPPj6oOx+5KjQ==}
+  fast-uri@3.1.3:
+    resolution: {integrity: sha512-i70LwGWUduXqzicKXWshooq+sWL1K3WUU5rKZNG/0i3a1OSoX3HqhH5WbWwTmqWfor4urUakGPiRQcleRZTwOg==}
 
-  fast-xml-builder@1.2.0:
-    resolution: {integrity: sha512-00aAWieqff+ZJhsXA4g1g7M8k+7AYoMUUHF+/zFb5U6Uv/P0Vl4QZo84/IcufzYalLuEj9928bXN9PbbFzMF0Q==}
+  fast-xml-builder@1.2.1:
+    resolution: {integrity: sha512-tPb5TTWfgfVx5BNSi2xV0eLr89POeXXn0dXIsCJ9m1narrWxeIyx6je9d7Rce/3NyXLbvuQmLkxq+RuxMWejvw==}
 
   fast-xml-parser@5.9.3:
     resolution: {integrity: sha512-brCNCeScma/kqa54J4PIDriSSSLssRkuYaUCpvHJulGc3HGI/xxKUCTDcYkAdqJsyb//ydpbxecjC3hB9+tb/g==}
@@ -1393,10 +1396,6 @@ packages:
     engines: {node: '>=14.16'}
     hasBin: true
 
-  is-obj@2.0.0:
-    resolution: {integrity: sha512-drqDG3cbczxxEJRoOXcOjtdp1J/lyp1mNn0xaznRs8+muBhgQcrnbspox5X5fOw0HnMnbfDzvnEMEtqDEJEo8w==}
-    engines: {node: '>=8'}
-
   is-plain-obj@4.1.0:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
     engines: {node: '>=12'}
@@ -1455,8 +1454,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@5.0.1:
-    resolution: {integrity: sha512-wVoTjP4Q6R0NW5hiZkVJaFZPWgtXfoGF+6LucL3/FtiNjmcHhYjEr5f1Kqjirc1nBW07J/ZuRFumqr2oqccEWg==}
+  linkify-it@5.0.2:
+    resolution: {integrity: sha512-ONTm2jCMAVZjgQa/Fy1kScXsuOoF5NPTsoFBdE1KVIZ2vAh/r9+Bqo+0jINCBYnavTPQZz38QzFTme79ENoN3Q==}
 
   lint-staged@17.0.8:
     resolution: {integrity: sha512-B2P/d+jVW0UXOQ0MVMLrB/9ydA1P+zz6jYfdrbbEd9ur3S2rcbduFWKiUCC02Sm5hbC8nrm7y24WuYMG54HfxA==}
@@ -1492,8 +1491,8 @@ packages:
     resolution: {integrity: sha512-RPimw/7aMdv2oqRrxKwvZXcPfwBrn/JZ2xYcY9Hus/6LaS3VOAKVWKWgNLCFSiOm1ESXinjsDlidVU7JlnCN2A==}
     engines: {node: 20 || >=22}
 
-  markdown-it@14.2.0:
-    resolution: {integrity: sha512-1TGiQiJVRQ3NPmZH6sx5Cfnmg6GQm9jvC1ch4TK511NjSJvjzKLzn5pPfZRNZkRPZP0HqCioSndqH8v2nRaWVQ==}
+  markdown-it@14.3.0:
+    resolution: {integrity: sha512-RCEsPjR+sr0x+AuYp601tKTkgFG4YEPLCzHST3cQ/fhlJkqAkz1L2/Qbp1j9qw5SBwQHFBoW8+hoN5xssOF0Tw==}
     hasBin: true
 
   math-intrinsics@1.1.0:
@@ -1509,6 +1508,10 @@ packages:
   meow@13.2.0:
     resolution: {integrity: sha512-pxQJQzB6djGPXh08dacEloMFopsOqGVRKFPYvPOt9XDZ1HasbgDZA74CJGreSU4G3Ak7EFJGoiH2auq+yXISgA==}
     engines: {node: '>=18'}
+
+  meow@14.1.0:
+    resolution: {integrity: sha512-EDYo6VlmtnumlcBCbh1gLJ//9jvM/ndXHfVXIFrZVr6fGcwTUyCTFNTLCKuY3ffbK8L/+3Mzqnd58RojiZqHVw==}
+    engines: {node: '>=20'}
 
   mime-db@1.52.0:
     resolution: {integrity: sha512-sPU4uV7dYlvtWJxwwxHD0PuihVNiE7TyAbQ5SWxDCB9mUYvOgroQOwYQQOKPJ8CIbE+1ETVlOoK1UC2nU3gYvg==}
@@ -1621,6 +1624,10 @@ packages:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
     engines: {node: '>=12'}
 
+  picomatch@4.0.5:
+    resolution: {integrity: sha512-RvwwcruNjI1ncT5xRakeyS9Lf8lcItv34KD+aif+VH9kduAyfYBipGh12274xtenIPZ119/R9BdTBa8gAwSh0A==}
+    engines: {node: '>=12'}
+
   playwright-core@1.61.1:
     resolution: {integrity: sha512-h7Qlt6m4REp25qvIdvbDtVmD4LqVXfpRxhORv9L0jzETM05p4fuPJ3dKyuSXQxDSbXnmS79HAgi9589lGSpLkg==}
     engines: {node: '>=18'}
@@ -1635,15 +1642,15 @@ packages:
     resolution: {integrity: sha512-dM0jVuXJPsDN6DvRpea484tCUaMiXWjuCn++HGTqUWzGDjv5tZkEZldAJ/UMlqRYGFrD/etByo4/xOuC/snX2A==}
     engines: {node: '>=20'}
 
-  preact@10.29.3:
-    resolution: {integrity: sha512-D9NL1GAnJZhc3RndVs4gDdxEeU9TcHgywMrhhOsnpdlvFjdbx0gAsLUnH6JEhlJH5giL7Tx5biWPUSEXE/HPzw==}
+  preact@10.29.4:
+    resolution: {integrity: sha512-GMpwh9+NJ8tSmqwIaVyFRQkiKfBEzQ+k7r7tle4W+kaJ+7wJiB9hFz9BixAomMtenPPSBfM4bZhXozGxhf0uFQ==}
 
   prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.9.1:
-    resolution: {integrity: sha512-ppiDo2CSwexck1eyZUwJHg/N3nf1+6IRCv7W/VJ5vaLnVCmB7+3CdRfMwoCHBBX6xTrREDTksZ4OZl5SSf4zXA==}
+  prettier@3.9.4:
+    resolution: {integrity: sha512-yWG/o/4oJfo036EKAfK6ACAoDOfHeRHx4tuxkfBZiauURiaSmYwlpOr5LQqKtIkRD2z1PLteme2WoxEnj4tHTg==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1792,8 +1799,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  tsx@4.22.4:
-    resolution: {integrity: sha512-X8EX+XV4QR5xCsrgxaED954zTDfY8KqlDtskKEL0cHhyS/P8b4IFOvGDQpsC9Q1XnLq915wEfwwY/zzskCtmhg==}
+  tsx@4.23.0:
+    resolution: {integrity: sha512-eUdUIaCr963q2h5u3+QwvYp0+eqPvn+egeqZUm0hwERCqqx1E3kK5ehbGCvqSE5MQAULr67ww0cA3jKc3YkM1w==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1899,43 +1906,43 @@ packages:
 
 snapshots:
 
-  '@allurereport/aql@3.13.2': {}
+  '@allurereport/aql@3.14.1': {}
 
-  '@allurereport/charts-api@3.13.2':
+  '@allurereport/charts-api@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       d3-shape: 3.2.0
 
-  '@allurereport/ci@3.13.2':
+  '@allurereport/ci@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
 
-  '@allurereport/core-api@3.13.2':
+  '@allurereport/core-api@3.14.1':
     dependencies:
       d3-shape: 3.2.0
 
-  '@allurereport/core@3.13.2(preact@10.29.3)(typescript@6.0.3)':
+  '@allurereport/core@3.14.1(preact@10.29.4)(typescript@6.0.3)':
     dependencies:
-      '@allurereport/ci': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-agent': 3.13.2
-      '@allurereport/plugin-allure2': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/plugin-awesome': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-classic': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-csv': 3.13.2
-      '@allurereport/plugin-dashboard': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-jira': 3.13.2
-      '@allurereport/plugin-log': 3.13.2
-      '@allurereport/plugin-progress': 3.13.2
-      '@allurereport/plugin-slack': 3.13.2
-      '@allurereport/plugin-testops': 3.13.2
-      '@allurereport/plugin-testplan': 3.13.2
-      '@allurereport/reader': 3.13.2
-      '@allurereport/reader-api': 3.13.2
-      '@allurereport/service': 3.13.2
-      '@allurereport/summary': 3.13.2(typescript@6.0.3)
+      '@allurereport/ci': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-agent': 3.14.1
+      '@allurereport/plugin-allure2': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/plugin-awesome': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-classic': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-csv': 3.14.1
+      '@allurereport/plugin-dashboard': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-jira': 3.14.1
+      '@allurereport/plugin-log': 3.14.1
+      '@allurereport/plugin-progress': 3.14.1
+      '@allurereport/plugin-slack': 3.14.1
+      '@allurereport/plugin-testops': 3.14.1
+      '@allurereport/plugin-testplan': 3.14.1
+      '@allurereport/reader': 3.14.1
+      '@allurereport/reader-api': 3.14.1
+      '@allurereport/service': 3.14.1
+      '@allurereport/summary': 3.14.1(typescript@6.0.3)
       glob: 13.0.6
       handlebars: 4.7.9
       node-stream-zip: 1.15.0
@@ -1949,116 +1956,116 @@ snapshots:
       - supports-color
       - typescript
 
-  '@allurereport/directory-watcher@3.13.2':
+  '@allurereport/directory-watcher@3.14.1':
     dependencies:
       chokidar: 5.0.0
 
-  '@allurereport/git@3.13.2':
+  '@allurereport/git@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
 
-  '@allurereport/plugin-agent@3.13.2':
+  '@allurereport/plugin-agent@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       yaml: 2.9.0
 
-  '@allurereport/plugin-allure2@3.13.2':
+  '@allurereport/plugin-allure2@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       find-up: 8.0.0
       handlebars: 4.7.9
 
-  '@allurereport/plugin-api@3.13.2':
+  '@allurereport/plugin-api@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
 
-  '@allurereport/plugin-awesome@3.13.2(preact@10.29.3)(typescript@6.0.3)':
+  '@allurereport/plugin-awesome@3.14.1(preact@10.29.4)(typescript@6.0.3)':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/web-awesome': 3.13.2(typescript@6.0.3)
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/web-awesome': 3.14.1(typescript@6.0.3)
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
       d3-shape: 3.2.0
       handlebars: 4.7.9
-      markdown-it: 14.2.0
+      markdown-it: 14.3.0
     transitivePeerDependencies:
       - preact
       - typescript
 
-  '@allurereport/plugin-classic@3.13.2(preact@10.29.3)(typescript@6.0.3)':
+  '@allurereport/plugin-classic@3.14.1(preact@10.29.4)(typescript@6.0.3)':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/web-awesome': 3.13.2(typescript@6.0.3)
-      '@allurereport/web-classic': 3.13.2(typescript@6.0.3)
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/web-awesome': 3.14.1(typescript@6.0.3)
+      '@allurereport/web-classic': 3.14.1(typescript@6.0.3)
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
       d3-shape: 3.2.0
       handlebars: 4.7.9
-      markdown-it: 14.2.0
+      markdown-it: 14.3.0
     transitivePeerDependencies:
       - preact
       - typescript
 
-  '@allurereport/plugin-csv@3.13.2':
+  '@allurereport/plugin-csv@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
 
-  '@allurereport/plugin-dashboard@3.13.2(preact@10.29.3)(typescript@6.0.3)':
+  '@allurereport/plugin-dashboard@3.14.1(preact@10.29.4)(typescript@6.0.3)':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
-      '@allurereport/web-dashboard': 3.13.2(typescript@6.0.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
+      '@allurereport/web-dashboard': 3.14.1(typescript@6.0.3)
       d3-shape: 3.2.0
       handlebars: 4.7.9
     transitivePeerDependencies:
       - preact
       - typescript
 
-  '@allurereport/plugin-jira@3.13.2':
+  '@allurereport/plugin-jira@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       axios: 1.18.1
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@allurereport/plugin-log@3.13.2':
+  '@allurereport/plugin-log@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       yoctocolors: 2.1.2
 
-  '@allurereport/plugin-progress@3.13.2':
+  '@allurereport/plugin-progress@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       yoctocolors: 2.1.2
 
-  '@allurereport/plugin-server-reload@3.13.2':
+  '@allurereport/plugin-server-reload@3.14.1':
     dependencies:
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/static-server': 3.13.2
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/static-server': 3.14.1
 
-  '@allurereport/plugin-slack@3.13.2':
+  '@allurereport/plugin-slack@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
 
-  '@allurereport/plugin-testops@3.13.2':
+  '@allurereport/plugin-testops@3.14.1':
     dependencies:
-      '@allurereport/ci': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/git': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/reader-api': 3.13.2
-      '@allurereport/service': 3.13.2
+      '@allurereport/ci': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/git': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/reader-api': 3.14.1
+      '@allurereport/service': 3.14.1
       axios: 1.18.1
       form-data: 4.0.6
       lodash-es: 4.18.1
@@ -2069,90 +2076,90 @@ snapshots:
       - debug
       - supports-color
 
-  '@allurereport/plugin-testplan@3.13.2':
+  '@allurereport/plugin-testplan@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
 
-  '@allurereport/reader-api@3.13.2':
+  '@allurereport/reader-api@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       mime-types: 2.1.35
 
-  '@allurereport/reader@3.13.2':
+  '@allurereport/reader@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/reader-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/reader-api': 3.14.1
       fast-xml-parser: 5.9.3
 
-  '@allurereport/service@3.13.2':
+  '@allurereport/service@3.14.1':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
       axios: 1.18.1
       open: 11.0.0
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@allurereport/static-server@3.13.2':
+  '@allurereport/static-server@3.14.1':
     dependencies:
-      '@allurereport/directory-watcher': 3.13.2
+      '@allurereport/directory-watcher': 3.14.1
       open: 11.0.0
 
-  '@allurereport/summary@3.13.2(typescript@6.0.3)':
+  '@allurereport/summary@3.14.1(typescript@6.0.3)':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/web-summary': 3.13.2(typescript@6.0.3)
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/web-summary': 3.14.1(typescript@6.0.3)
       handlebars: 4.7.9
     transitivePeerDependencies:
       - typescript
 
-  '@allurereport/web-awesome@3.13.2(typescript@6.0.3)':
+  '@allurereport/web-awesome@3.14.1(typescript@6.0.3)':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
-      '@allurereport/web-components': 3.13.2
-      '@preact/signals': 2.9.2(preact@10.29.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
+      '@allurereport/web-components': 3.14.1
+      '@preact/signals': 2.9.2(preact@10.29.4)
       clsx: 2.1.1
       d3-shape: 3.2.0
       i18next: 24.2.3(typescript@6.0.3)
       md5: 2.3.0
       minisearch: 7.2.0
-      preact: 10.29.3
+      preact: 10.29.4
       prismjs: 1.30.0
     transitivePeerDependencies:
       - typescript
 
-  '@allurereport/web-classic@3.13.2(typescript@6.0.3)':
+  '@allurereport/web-classic@3.14.1(typescript@6.0.3)':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
-      '@allurereport/web-components': 3.13.2
-      '@preact/signals': 2.9.2(preact@10.29.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
+      '@allurereport/web-components': 3.14.1
+      '@preact/signals': 2.9.2(preact@10.29.4)
       clsx: 2.1.1
       d3-shape: 3.2.0
       i18next: 24.2.3(typescript@6.0.3)
       md5: 2.3.0
-      preact: 10.29.3
+      preact: 10.29.4
       prismjs: 1.30.0
       split.js: 1.6.5
     transitivePeerDependencies:
       - typescript
 
-  '@allurereport/web-commons@3.13.2(preact@10.29.3)':
+  '@allurereport/web-commons@3.14.1(preact@10.29.4)':
     dependencies:
-      '@allurereport/aql': 3.13.2
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@preact/signals': 2.9.2(preact@10.29.3)
+      '@allurereport/aql': 3.14.1
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@preact/signals': 2.9.2(preact@10.29.4)
       '@preact/signals-core': 1.14.3
       ansi-to-html: 0.7.2
       d3-interpolate: 3.0.1
@@ -2163,25 +2170,25 @@ snapshots:
     transitivePeerDependencies:
       - preact
 
-  '@allurereport/web-components@3.13.2':
+  '@allurereport/web-components@3.14.1':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
       '@floating-ui/dom': 1.7.6
-      '@nivo/bar': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/funnel': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/heatmap': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/line': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/pie': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/treemap': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@preact/compat': 18.3.2(preact@10.29.3)
-      '@preact/signals': 2.9.2(preact@10.29.3)
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/bar': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/funnel': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/heatmap': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/line': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/pie': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/treemap': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@preact/compat': 18.3.2(preact@10.29.4)
+      '@preact/signals': 2.9.2(preact@10.29.4)
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       clsx: 2.1.1
       d3-array: 3.2.4
       d3-axis: 3.0.0
@@ -2195,36 +2202,36 @@ snapshots:
       d3-tip: 0.9.1
       d3-transition: 3.0.1(d3-selection@3.0.0)
       lodash: 4.18.1
-      markdown-it: 14.2.0
-      preact: 10.29.3
+      markdown-it: 14.3.0
+      preact: 10.29.4
       prismjs: 1.30.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
-      react-dom: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
+      react-dom: '@preact/compat@18.3.2(preact@10.29.4)'
       sortablejs: 1.15.7
-      use-debounce: 10.1.1(@preact/compat@18.3.2(preact@10.29.3))
+      use-debounce: 10.1.1(@preact/compat@18.3.2(preact@10.29.4))
 
-  '@allurereport/web-dashboard@3.13.2(typescript@6.0.3)':
+  '@allurereport/web-dashboard@3.14.1(typescript@6.0.3)':
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
-      '@allurereport/web-components': 3.13.2
-      '@preact/signals': 2.9.2(preact@10.29.3)
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
+      '@allurereport/web-components': 3.14.1
+      '@preact/signals': 2.9.2(preact@10.29.4)
       clsx: 2.1.1
       i18next: 24.2.3(typescript@6.0.3)
-      preact: 10.29.3
+      preact: 10.29.4
     transitivePeerDependencies:
       - typescript
 
-  '@allurereport/web-summary@3.13.2(typescript@6.0.3)':
+  '@allurereport/web-summary@3.14.1(typescript@6.0.3)':
     dependencies:
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/web-commons': 3.13.2(preact@10.29.3)
-      '@allurereport/web-components': 3.13.2
-      '@preact/signals': 2.9.2(preact@10.29.3)
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/web-commons': 3.14.1(preact@10.29.4)
+      '@allurereport/web-components': 3.14.1
+      '@preact/signals': 2.9.2(preact@10.29.4)
       clsx: 2.1.1
       i18next: 24.2.3(typescript@6.0.3)
-      preact: 10.29.3
+      preact: 10.29.4
     transitivePeerDependencies:
       - typescript
 
@@ -2238,14 +2245,14 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
-  '@commitlint/cli@21.1.0(@types/node@26.0.1)(conventional-commits-parser@6.4.0)(typescript@6.0.3)':
+  '@commitlint/cli@21.2.0(@types/node@26.1.0)(conventional-commits-parser@6.4.0)(typescript@6.0.3)':
     dependencies:
-      '@commitlint/config-conventional': 21.1.0
-      '@commitlint/format': 21.1.0
-      '@commitlint/lint': 21.1.0
-      '@commitlint/load': 21.1.0(@types/node@26.0.1)(typescript@6.0.3)
-      '@commitlint/read': 21.1.0(conventional-commits-parser@6.4.0)
-      '@commitlint/types': 21.1.0
+      '@commitlint/config-conventional': 21.2.0
+      '@commitlint/format': 21.2.0
+      '@commitlint/lint': 21.2.0
+      '@commitlint/load': 21.2.0(@types/node@26.1.0)(typescript@6.0.3)
+      '@commitlint/read': 21.2.0(conventional-commits-parser@6.4.0)
+      '@commitlint/types': 21.2.0
       tinyexec: 1.2.4
       yargs: 18.0.0
     transitivePeerDependencies:
@@ -2254,48 +2261,48 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
-  '@commitlint/config-conventional@21.1.0':
+  '@commitlint/config-conventional@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
-      conventional-changelog-conventionalcommits: 9.3.1
+      '@commitlint/types': 21.2.0
+      conventional-changelog-conventionalcommits: 10.2.1
 
-  '@commitlint/config-validator@21.1.0':
+  '@commitlint/config-validator@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
+      '@commitlint/types': 21.2.0
       ajv: 8.20.0
 
-  '@commitlint/ensure@21.1.0':
+  '@commitlint/ensure@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
+      '@commitlint/types': 21.2.0
       es-toolkit: 1.49.0
 
   '@commitlint/execute-rule@21.0.1': {}
 
-  '@commitlint/format@21.1.0':
+  '@commitlint/format@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
+      '@commitlint/types': 21.2.0
       picocolors: 1.1.1
 
-  '@commitlint/is-ignored@21.1.0':
+  '@commitlint/is-ignored@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
+      '@commitlint/types': 21.2.0
       semver: 7.8.5
 
-  '@commitlint/lint@21.1.0':
+  '@commitlint/lint@21.2.0':
     dependencies:
-      '@commitlint/is-ignored': 21.1.0
-      '@commitlint/parse': 21.1.0
-      '@commitlint/rules': 21.1.0
-      '@commitlint/types': 21.1.0
+      '@commitlint/is-ignored': 21.2.0
+      '@commitlint/parse': 21.2.0
+      '@commitlint/rules': 21.2.0
+      '@commitlint/types': 21.2.0
 
-  '@commitlint/load@21.1.0(@types/node@26.0.1)(typescript@6.0.3)':
+  '@commitlint/load@21.2.0(@types/node@26.1.0)(typescript@6.0.3)':
     dependencies:
-      '@commitlint/config-validator': 21.1.0
+      '@commitlint/config-validator': 21.2.0
       '@commitlint/execute-rule': 21.0.1
-      '@commitlint/resolve-extends': 21.1.0
-      '@commitlint/types': 21.1.0
+      '@commitlint/resolve-extends': 21.2.0
+      '@commitlint/types': 21.2.0
       cosmiconfig: 9.0.2(typescript@6.0.3)
-      cosmiconfig-typescript-loader: 6.3.0(@types/node@26.0.1)(cosmiconfig@9.0.2(typescript@6.0.3))(typescript@6.0.3)
+      cosmiconfig-typescript-loader: 6.3.0(@types/node@26.1.0)(cosmiconfig@9.0.2(typescript@6.0.3))(typescript@6.0.3)
       es-toolkit: 1.49.0
       is-plain-obj: 4.1.0
       picocolors: 1.1.1
@@ -2303,48 +2310,48 @@ snapshots:
       - '@types/node'
       - typescript
 
-  '@commitlint/message@21.0.2': {}
+  '@commitlint/message@21.2.0': {}
 
-  '@commitlint/parse@21.1.0':
+  '@commitlint/parse@21.2.0':
     dependencies:
-      '@commitlint/types': 21.1.0
-      conventional-changelog-angular: 8.3.1
-      conventional-commits-parser: 6.4.0
+      '@commitlint/types': 21.2.0
+      conventional-changelog-angular: 9.2.1
+      conventional-commits-parser: 7.0.1
 
-  '@commitlint/read@21.1.0(conventional-commits-parser@6.4.0)':
+  '@commitlint/read@21.2.0(conventional-commits-parser@6.4.0)':
     dependencies:
-      '@commitlint/top-level': 21.0.2
-      '@commitlint/types': 21.1.0
+      '@commitlint/top-level': 21.2.0
+      '@commitlint/types': 21.2.0
       git-raw-commits: 5.0.1(conventional-commits-parser@6.4.0)
       tinyexec: 1.2.4
     transitivePeerDependencies:
       - conventional-commits-filter
       - conventional-commits-parser
 
-  '@commitlint/resolve-extends@21.1.0':
+  '@commitlint/resolve-extends@21.2.0':
     dependencies:
-      '@commitlint/config-validator': 21.1.0
-      '@commitlint/types': 21.1.0
+      '@commitlint/config-validator': 21.2.0
+      '@commitlint/types': 21.2.0
       es-toolkit: 1.49.0
       global-directory: 5.0.0
       resolve-from: 5.0.0
 
-  '@commitlint/rules@21.1.0':
+  '@commitlint/rules@21.2.0':
     dependencies:
-      '@commitlint/ensure': 21.1.0
-      '@commitlint/message': 21.0.2
+      '@commitlint/ensure': 21.2.0
+      '@commitlint/message': 21.2.0
       '@commitlint/to-lines': 21.0.1
-      '@commitlint/types': 21.1.0
+      '@commitlint/types': 21.2.0
 
   '@commitlint/to-lines@21.0.1': {}
 
-  '@commitlint/top-level@21.0.2':
+  '@commitlint/top-level@21.2.0':
     dependencies:
       escalade: 3.2.0
 
-  '@commitlint/types@21.1.0':
+  '@commitlint/types@21.2.0':
     dependencies:
-      conventional-commits-parser: 6.4.0
+      conventional-commits-parser: 7.0.1
       picocolors: 1.1.1
 
   '@conventional-changelog/git-client@2.7.0(conventional-commits-parser@6.4.0)':
@@ -2355,84 +2362,86 @@ snapshots:
     optionalDependencies:
       conventional-commits-parser: 6.4.0
 
+  '@conventional-changelog/template@1.2.1': {}
+
   '@epic-web/invariant@1.0.0': {}
 
-  '@esbuild/aix-ppc64@0.28.0':
+  '@esbuild/aix-ppc64@0.28.1':
     optional: true
 
-  '@esbuild/android-arm64@0.28.0':
+  '@esbuild/android-arm64@0.28.1':
     optional: true
 
-  '@esbuild/android-arm@0.28.0':
+  '@esbuild/android-arm@0.28.1':
     optional: true
 
-  '@esbuild/android-x64@0.28.0':
+  '@esbuild/android-x64@0.28.1':
     optional: true
 
-  '@esbuild/darwin-arm64@0.28.0':
+  '@esbuild/darwin-arm64@0.28.1':
     optional: true
 
-  '@esbuild/darwin-x64@0.28.0':
+  '@esbuild/darwin-x64@0.28.1':
     optional: true
 
-  '@esbuild/freebsd-arm64@0.28.0':
+  '@esbuild/freebsd-arm64@0.28.1':
     optional: true
 
-  '@esbuild/freebsd-x64@0.28.0':
+  '@esbuild/freebsd-x64@0.28.1':
     optional: true
 
-  '@esbuild/linux-arm64@0.28.0':
+  '@esbuild/linux-arm64@0.28.1':
     optional: true
 
-  '@esbuild/linux-arm@0.28.0':
+  '@esbuild/linux-arm@0.28.1':
     optional: true
 
-  '@esbuild/linux-ia32@0.28.0':
+  '@esbuild/linux-ia32@0.28.1':
     optional: true
 
-  '@esbuild/linux-loong64@0.28.0':
+  '@esbuild/linux-loong64@0.28.1':
     optional: true
 
-  '@esbuild/linux-mips64el@0.28.0':
+  '@esbuild/linux-mips64el@0.28.1':
     optional: true
 
-  '@esbuild/linux-ppc64@0.28.0':
+  '@esbuild/linux-ppc64@0.28.1':
     optional: true
 
-  '@esbuild/linux-riscv64@0.28.0':
+  '@esbuild/linux-riscv64@0.28.1':
     optional: true
 
-  '@esbuild/linux-s390x@0.28.0':
+  '@esbuild/linux-s390x@0.28.1':
     optional: true
 
-  '@esbuild/linux-x64@0.28.0':
+  '@esbuild/linux-x64@0.28.1':
     optional: true
 
-  '@esbuild/netbsd-arm64@0.28.0':
+  '@esbuild/netbsd-arm64@0.28.1':
     optional: true
 
-  '@esbuild/netbsd-x64@0.28.0':
+  '@esbuild/netbsd-x64@0.28.1':
     optional: true
 
-  '@esbuild/openbsd-arm64@0.28.0':
+  '@esbuild/openbsd-arm64@0.28.1':
     optional: true
 
-  '@esbuild/openbsd-x64@0.28.0':
+  '@esbuild/openbsd-x64@0.28.1':
     optional: true
 
-  '@esbuild/openharmony-arm64@0.28.0':
+  '@esbuild/openharmony-arm64@0.28.1':
     optional: true
 
-  '@esbuild/sunos-x64@0.28.0':
+  '@esbuild/sunos-x64@0.28.1':
     optional: true
 
-  '@esbuild/win32-arm64@0.28.0':
+  '@esbuild/win32-arm64@0.28.1':
     optional: true
 
-  '@esbuild/win32-ia32@0.28.0':
+  '@esbuild/win32-ia32@0.28.1':
     optional: true
 
-  '@esbuild/win32-x64@0.28.0':
+  '@esbuild/win32-x64@0.28.1':
     optional: true
 
   '@eslint-community/eslint-utils@4.9.1(eslint@10.6.0(jiti@2.6.1))':
@@ -2492,74 +2501,74 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@nivo/annotations@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/annotations@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/arcs@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/arcs@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-shape': 3.1.8
       d3-shape: 3.2.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/axes@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/axes@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@nivo/scales': 0.99.0
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-format': 1.4.5
       '@types/d3-time-format': 2.3.4
       d3-format: 1.4.5
       d3-time-format: 3.0.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/bar@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/bar@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@nivo/canvas': 0.99.0
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@nivo/scales': 0.99.0
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-scale': 4.0.9
       '@types/d3-shape': 3.1.8
       d3-scale: 4.0.2
       d3-shape: 3.2.0
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
   '@nivo/canvas@0.99.0': {}
 
-  '@nivo/colors@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/colors@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-color': 3.1.3
       '@types/d3-scale': 4.0.9
       '@types/d3-scale-chromatic': 3.1.0
@@ -2567,15 +2576,15 @@ snapshots:
       d3-scale: 4.0.2
       d3-scale-chromatic: 3.1.0
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/core@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/core@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-shape': 3.1.8
       d3-color: 3.1.0
       d3-format: 1.4.5
@@ -2585,89 +2594,89 @@ snapshots:
       d3-shape: 3.2.0
       d3-time-format: 3.0.0
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
-      react-virtualized-auto-sizer: 1.0.26(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      use-debounce: 10.1.1(@preact/compat@18.3.2(preact@10.29.3))
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
+      react-virtualized-auto-sizer: 1.0.26(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      use-debounce: 10.1.1(@preact/compat@18.3.2(preact@10.29.4))
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/funnel@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/funnel@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-scale': 4.0.9
       '@types/d3-shape': 3.1.8
       d3-scale: 4.0.2
       d3-shape: 3.2.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/heatmap@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/heatmap@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@nivo/scales': 0.99.0
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-scale': 4.0.9
       d3-scale: 4.0.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/legends@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/legends@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-scale': 4.0.9
       d3-scale: 4.0.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/line@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/line@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/annotations': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/axes': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@nivo/scales': 0.99.0
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/voronoi': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/voronoi': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-shape': 3.1.8
       d3-shape: 3.2.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/pie@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/pie@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/arcs': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/arcs': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/legends': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-shape': 3.1.8
       d3-shape: 3.2.0
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
@@ -2683,55 +2692,55 @@ snapshots:
       d3-time-format: 3.0.0
       lodash: 4.18.1
 
-  '@nivo/text@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/text@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/theming@0.99.0(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/theming@0.99.0(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
 
-  '@nivo/tooltip@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/tooltip@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/treemap@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/treemap@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/colors': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/text': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/web': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-hierarchy': 3.1.7
       d3-hierarchy: 3.1.2
       lodash: 4.18.1
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
-  '@nivo/voronoi@0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@nivo/voronoi@0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))
-      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))
+      '@nivo/core': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/theming': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))
+      '@nivo/tooltip': 0.99.0(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))
       '@types/d3-delaunay': 6.0.4
       '@types/d3-scale': 4.0.9
       d3-delaunay: 6.0.4
       d3-scale: 4.0.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
     transitivePeerDependencies:
       - react-dom
 
@@ -2741,55 +2750,57 @@ snapshots:
     dependencies:
       playwright: 1.61.1
 
-  '@preact/compat@18.3.2(preact@10.29.3)':
+  '@preact/compat@18.3.2(preact@10.29.4)':
     dependencies:
-      preact: 10.29.3
+      preact: 10.29.4
 
   '@preact/signals-core@1.14.3': {}
 
-  '@preact/signals@2.9.2(preact@10.29.3)':
+  '@preact/signals@2.9.2(preact@10.29.4)':
     dependencies:
       '@preact/signals-core': 1.14.3
-      preact: 10.29.3
+      preact: 10.29.4
 
-  '@react-spring/animated@10.1.2(@preact/compat@18.3.2(preact@10.29.3))':
+  '@react-spring/animated@10.1.2(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
+      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
       '@react-spring/types': 10.1.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
 
-  '@react-spring/core@10.1.2(@preact/compat@18.3.2(preact@10.29.3))':
+  '@react-spring/core@10.1.2(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@react-spring/animated': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
+      '@react-spring/animated': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
       '@react-spring/types': 10.1.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
 
   '@react-spring/rafz@10.1.2': {}
 
-  '@react-spring/shared@10.1.2(@preact/compat@18.3.2(preact@10.29.3))':
+  '@react-spring/shared@10.1.2(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
       '@react-spring/rafz': 10.1.2
       '@react-spring/types': 10.1.2
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
 
   '@react-spring/types@10.1.2': {}
 
-  '@react-spring/web@10.1.2(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3))':
+  '@react-spring/web@10.1.2(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4))':
     dependencies:
-      '@react-spring/animated': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
-      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.3))
+      '@react-spring/animated': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/core': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
+      '@react-spring/shared': 10.1.2(@preact/compat@18.3.2(preact@10.29.4))
       '@react-spring/types': 10.1.2
       csstype: 3.2.3
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
-      react-dom: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
+      react-dom: '@preact/compat@18.3.2(preact@10.29.4)'
 
   '@simple-libs/child-process-utils@1.0.2':
     dependencies:
       '@simple-libs/stream-utils': 1.2.0
 
   '@simple-libs/stream-utils@1.2.0': {}
+
+  '@simple-libs/stream-utils@2.0.0': {}
 
   '@types/d3-color@3.1.3': {}
 
@@ -2829,21 +2840,21 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@26.0.1':
+  '@types/node@26.1.0':
     dependencies:
       undici-types: 8.3.0
 
   '@types/trusted-types@2.0.7':
     optional: true
 
-  '@typescript-eslint/eslint-plugin@8.62.0(@typescript-eslint/parser@8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
+  '@typescript-eslint/eslint-plugin@8.62.1(@typescript-eslint/parser@8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3))(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
-      '@typescript-eslint/scope-manager': 8.62.0
-      '@typescript-eslint/type-utils': 8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
-      '@typescript-eslint/visitor-keys': 8.62.0
+      '@typescript-eslint/parser': 8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+      '@typescript-eslint/scope-manager': 8.62.1
+      '@typescript-eslint/type-utils': 8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+      '@typescript-eslint/visitor-keys': 8.62.1
       eslint: 10.6.0(jiti@2.6.1)
       ignore: 7.0.5
       natural-compare: 1.4.0
@@ -2852,41 +2863,41 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
+  '@typescript-eslint/parser@8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/scope-manager': 8.62.0
-      '@typescript-eslint/types': 8.62.0
-      '@typescript-eslint/typescript-estree': 8.62.0(typescript@6.0.3)
-      '@typescript-eslint/visitor-keys': 8.62.0
+      '@typescript-eslint/scope-manager': 8.62.1
+      '@typescript-eslint/types': 8.62.1
+      '@typescript-eslint/typescript-estree': 8.62.1(typescript@6.0.3)
+      '@typescript-eslint/visitor-keys': 8.62.1
       debug: 4.4.3
       eslint: 10.6.0(jiti@2.6.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/project-service@8.62.0(typescript@6.0.3)':
+  '@typescript-eslint/project-service@8.62.1(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.62.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.62.0
+      '@typescript-eslint/tsconfig-utils': 8.62.1(typescript@6.0.3)
+      '@typescript-eslint/types': 8.62.1
       debug: 4.4.3
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/scope-manager@8.62.0':
+  '@typescript-eslint/scope-manager@8.62.1':
     dependencies:
-      '@typescript-eslint/types': 8.62.0
-      '@typescript-eslint/visitor-keys': 8.62.0
+      '@typescript-eslint/types': 8.62.1
+      '@typescript-eslint/visitor-keys': 8.62.1
 
-  '@typescript-eslint/tsconfig-utils@8.62.0(typescript@6.0.3)':
+  '@typescript-eslint/tsconfig-utils@8.62.1(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
-  '@typescript-eslint/type-utils@8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
+  '@typescript-eslint/type-utils@8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/types': 8.62.0
-      '@typescript-eslint/typescript-estree': 8.62.0(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
+      '@typescript-eslint/types': 8.62.1
+      '@typescript-eslint/typescript-estree': 8.62.1(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)
       debug: 4.4.3
       eslint: 10.6.0(jiti@2.6.1)
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -2894,14 +2905,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/types@8.62.0': {}
+  '@typescript-eslint/types@8.62.1': {}
 
-  '@typescript-eslint/typescript-estree@8.62.0(typescript@6.0.3)':
+  '@typescript-eslint/typescript-estree@8.62.1(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/project-service': 8.62.0(typescript@6.0.3)
-      '@typescript-eslint/tsconfig-utils': 8.62.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.62.0
-      '@typescript-eslint/visitor-keys': 8.62.0
+      '@typescript-eslint/project-service': 8.62.1(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.62.1(typescript@6.0.3)
+      '@typescript-eslint/types': 8.62.1
+      '@typescript-eslint/visitor-keys': 8.62.1
       debug: 4.4.3
       minimatch: 10.2.5
       semver: 7.8.5
@@ -2911,20 +2922,20 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.62.0(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
+  '@typescript-eslint/utils@8.62.1(eslint@10.6.0(jiti@2.6.1))(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.6.0(jiti@2.6.1))
-      '@typescript-eslint/scope-manager': 8.62.0
-      '@typescript-eslint/types': 8.62.0
-      '@typescript-eslint/typescript-estree': 8.62.0(typescript@6.0.3)
+      '@typescript-eslint/scope-manager': 8.62.1
+      '@typescript-eslint/types': 8.62.1
+      '@typescript-eslint/typescript-estree': 8.62.1(typescript@6.0.3)
       eslint: 10.6.0(jiti@2.6.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/visitor-keys@8.62.0':
+  '@typescript-eslint/visitor-keys@8.62.1':
     dependencies:
-      '@typescript-eslint/types': 8.62.0
+      '@typescript-eslint/types': 8.62.1
       eslint-visitor-keys: 5.0.1
 
   abort-controller@3.0.0:
@@ -2937,7 +2948,7 @@ snapshots:
 
   acorn@8.17.0: {}
 
-  adm-zip@0.5.17: {}
+  adm-zip@0.5.18: {}
 
   agent-base@6.0.2:
     dependencies:
@@ -2955,7 +2966,7 @@ snapshots:
   ajv@8.20.0:
     dependencies:
       fast-deep-equal: 3.1.3
-      fast-uri: 3.1.2
+      fast-uri: 3.1.3
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
@@ -2970,29 +2981,29 @@ snapshots:
       '@playwright/test': 1.61.1
       allure-js-commons: 3.10.2(allure-playwright@3.10.2(@playwright/test@1.61.1))
 
-  allure@3.13.2(preact@10.29.3)(typescript@6.0.3):
+  allure@3.14.1(preact@10.29.4)(typescript@6.0.3):
     dependencies:
-      '@allurereport/charts-api': 3.13.2
-      '@allurereport/ci': 3.13.2
-      '@allurereport/core': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/core-api': 3.13.2
-      '@allurereport/directory-watcher': 3.13.2
-      '@allurereport/plugin-agent': 3.13.2
-      '@allurereport/plugin-allure2': 3.13.2
-      '@allurereport/plugin-api': 3.13.2
-      '@allurereport/plugin-awesome': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-classic': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-csv': 3.13.2
-      '@allurereport/plugin-dashboard': 3.13.2(preact@10.29.3)(typescript@6.0.3)
-      '@allurereport/plugin-jira': 3.13.2
-      '@allurereport/plugin-log': 3.13.2
-      '@allurereport/plugin-progress': 3.13.2
-      '@allurereport/plugin-server-reload': 3.13.2
-      '@allurereport/plugin-slack': 3.13.2
-      '@allurereport/reader-api': 3.13.2
-      '@allurereport/service': 3.13.2
-      '@allurereport/static-server': 3.13.2
-      adm-zip: 0.5.17
+      '@allurereport/charts-api': 3.14.1
+      '@allurereport/ci': 3.14.1
+      '@allurereport/core': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/core-api': 3.14.1
+      '@allurereport/directory-watcher': 3.14.1
+      '@allurereport/plugin-agent': 3.14.1
+      '@allurereport/plugin-allure2': 3.14.1
+      '@allurereport/plugin-api': 3.14.1
+      '@allurereport/plugin-awesome': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-classic': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-csv': 3.14.1
+      '@allurereport/plugin-dashboard': 3.14.1(preact@10.29.4)(typescript@6.0.3)
+      '@allurereport/plugin-jira': 3.14.1
+      '@allurereport/plugin-log': 3.14.1
+      '@allurereport/plugin-progress': 3.14.1
+      '@allurereport/plugin-server-reload': 3.14.1
+      '@allurereport/plugin-slack': 3.14.1
+      '@allurereport/reader-api': 3.14.1
+      '@allurereport/service': 3.14.1
+      '@allurereport/static-server': 3.14.1
+      adm-zip: 0.5.18
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
       glob: 13.0.6
       lodash.omit: 4.18.0
@@ -3020,8 +3031,6 @@ snapshots:
   anynum@1.0.1: {}
 
   argparse@2.0.1: {}
-
-  array-ify@1.0.0: {}
 
   asynckit@0.4.0: {}
 
@@ -3090,11 +3099,6 @@ snapshots:
     dependencies:
       delayed-stream: 1.0.0
 
-  compare-func@2.0.0:
-    dependencies:
-      array-ify: 1.0.0
-      dot-prop: 5.3.0
-
   compress-commons@7.0.1:
     dependencies:
       crc-32: 1.2.2
@@ -3103,22 +3107,28 @@ snapshots:
       normalize-path: 3.0.0
       readable-stream: 4.7.0
 
-  conventional-changelog-angular@8.3.1:
+  conventional-changelog-angular@9.2.1:
     dependencies:
-      compare-func: 2.0.0
+      '@conventional-changelog/template': 1.2.1
 
-  conventional-changelog-conventionalcommits@9.3.1:
+  conventional-changelog-conventionalcommits@10.2.1:
     dependencies:
-      compare-func: 2.0.0
+      '@conventional-changelog/template': 1.2.1
 
   conventional-commits-parser@6.4.0:
     dependencies:
       '@simple-libs/stream-utils': 1.2.0
       meow: 13.2.0
+    optional: true
 
-  cosmiconfig-typescript-loader@6.3.0(@types/node@26.0.1)(cosmiconfig@9.0.2(typescript@6.0.3))(typescript@6.0.3):
+  conventional-commits-parser@7.0.1:
     dependencies:
-      '@types/node': 26.0.1
+      '@simple-libs/stream-utils': 2.0.0
+      meow: 14.1.0
+
+  cosmiconfig-typescript-loader@6.3.0(@types/node@26.1.0)(cosmiconfig@9.0.2(typescript@6.0.3))(typescript@6.0.3):
+    dependencies:
+      '@types/node': 26.1.0
       cosmiconfig: 9.0.2(typescript@6.0.3)
       jiti: 2.6.1
       typescript: 6.0.3
@@ -3283,10 +3293,6 @@ snapshots:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
-  dot-prop@5.3.0:
-    dependencies:
-      is-obj: 2.0.0
-
   dotenv@17.4.2: {}
 
   dunder-proto@1.0.1:
@@ -3326,34 +3332,34 @@ snapshots:
 
   es-toolkit@1.49.0: {}
 
-  esbuild@0.28.0:
+  esbuild@0.28.1:
     optionalDependencies:
-      '@esbuild/aix-ppc64': 0.28.0
-      '@esbuild/android-arm': 0.28.0
-      '@esbuild/android-arm64': 0.28.0
-      '@esbuild/android-x64': 0.28.0
-      '@esbuild/darwin-arm64': 0.28.0
-      '@esbuild/darwin-x64': 0.28.0
-      '@esbuild/freebsd-arm64': 0.28.0
-      '@esbuild/freebsd-x64': 0.28.0
-      '@esbuild/linux-arm': 0.28.0
-      '@esbuild/linux-arm64': 0.28.0
-      '@esbuild/linux-ia32': 0.28.0
-      '@esbuild/linux-loong64': 0.28.0
-      '@esbuild/linux-mips64el': 0.28.0
-      '@esbuild/linux-ppc64': 0.28.0
-      '@esbuild/linux-riscv64': 0.28.0
-      '@esbuild/linux-s390x': 0.28.0
-      '@esbuild/linux-x64': 0.28.0
-      '@esbuild/netbsd-arm64': 0.28.0
-      '@esbuild/netbsd-x64': 0.28.0
-      '@esbuild/openbsd-arm64': 0.28.0
-      '@esbuild/openbsd-x64': 0.28.0
-      '@esbuild/openharmony-arm64': 0.28.0
-      '@esbuild/sunos-x64': 0.28.0
-      '@esbuild/win32-arm64': 0.28.0
-      '@esbuild/win32-ia32': 0.28.0
-      '@esbuild/win32-x64': 0.28.0
+      '@esbuild/aix-ppc64': 0.28.1
+      '@esbuild/android-arm': 0.28.1
+      '@esbuild/android-arm64': 0.28.1
+      '@esbuild/android-x64': 0.28.1
+      '@esbuild/darwin-arm64': 0.28.1
+      '@esbuild/darwin-x64': 0.28.1
+      '@esbuild/freebsd-arm64': 0.28.1
+      '@esbuild/freebsd-x64': 0.28.1
+      '@esbuild/linux-arm': 0.28.1
+      '@esbuild/linux-arm64': 0.28.1
+      '@esbuild/linux-ia32': 0.28.1
+      '@esbuild/linux-loong64': 0.28.1
+      '@esbuild/linux-mips64el': 0.28.1
+      '@esbuild/linux-ppc64': 0.28.1
+      '@esbuild/linux-riscv64': 0.28.1
+      '@esbuild/linux-s390x': 0.28.1
+      '@esbuild/linux-x64': 0.28.1
+      '@esbuild/netbsd-arm64': 0.28.1
+      '@esbuild/netbsd-x64': 0.28.1
+      '@esbuild/openbsd-arm64': 0.28.1
+      '@esbuild/openbsd-x64': 0.28.1
+      '@esbuild/openharmony-arm64': 0.28.1
+      '@esbuild/sunos-x64': 0.28.1
+      '@esbuild/win32-arm64': 0.28.1
+      '@esbuild/win32-ia32': 0.28.1
+      '@esbuild/win32-x64': 0.28.1
 
   escalade@3.2.0: {}
 
@@ -3437,9 +3443,9 @@ snapshots:
 
   fast-levenshtein@2.0.6: {}
 
-  fast-uri@3.1.2: {}
+  fast-uri@3.1.3: {}
 
-  fast-xml-builder@1.2.0:
+  fast-xml-builder@1.2.1:
     dependencies:
       path-expression-matcher: 1.6.1
       xml-naming: 0.1.0
@@ -3447,15 +3453,15 @@ snapshots:
   fast-xml-parser@5.9.3:
     dependencies:
       '@nodable/entities': 2.2.0
-      fast-xml-builder: 1.2.0
+      fast-xml-builder: 1.2.1
       is-unsafe: 1.0.1
       path-expression-matcher: 1.6.1
       strnum: 2.4.1
       xml-naming: 0.1.0
 
-  fdir@6.5.0(picomatch@4.0.4):
+  fdir@6.5.0(picomatch@4.0.5):
     optionalDependencies:
-      picomatch: 4.0.4
+      picomatch: 4.0.5
 
   file-entry-cache@8.0.0:
     dependencies:
@@ -3617,8 +3623,6 @@ snapshots:
     dependencies:
       is-docker: 3.0.0
 
-  is-obj@2.0.0: {}
-
   is-plain-obj@4.1.0: {}
 
   is-stream@4.0.1: {}
@@ -3662,7 +3666,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@5.0.1:
+  linkify-it@5.0.2:
     dependencies:
       uc.micro: 2.1.0
 
@@ -3707,11 +3711,11 @@ snapshots:
 
   lru-cache@11.5.1: {}
 
-  markdown-it@14.2.0:
+  markdown-it@14.3.0:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.1
+      linkify-it: 5.0.2
       mdurl: 2.0.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
@@ -3727,6 +3731,8 @@ snapshots:
   mdurl@2.0.0: {}
 
   meow@13.2.0: {}
+
+  meow@14.1.0: {}
 
   mime-db@1.52.0: {}
 
@@ -3826,6 +3832,8 @@ snapshots:
 
   picomatch@4.0.4: {}
 
+  picomatch@4.0.5: {}
+
   playwright-core@1.61.1: {}
 
   playwright@1.61.1:
@@ -3836,11 +3844,11 @@ snapshots:
 
   powershell-utils@0.1.0: {}
 
-  preact@10.29.3: {}
+  preact@10.29.4: {}
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.9.1: {}
+  prettier@3.9.4: {}
 
   prismjs@1.30.0: {}
 
@@ -3859,10 +3867,10 @@ snapshots:
 
   punycode@2.3.1: {}
 
-  react-virtualized-auto-sizer@1.0.26(@preact/compat@18.3.2(preact@10.29.3))(@preact/compat@18.3.2(preact@10.29.3)):
+  react-virtualized-auto-sizer@1.0.26(@preact/compat@18.3.2(preact@10.29.4))(@preact/compat@18.3.2(preact@10.29.4)):
     dependencies:
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
-      react-dom: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
+      react-dom: '@preact/compat@18.3.2(preact@10.29.4)'
 
   readable-stream@4.7.0:
     dependencies:
@@ -3950,16 +3958,16 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.5)
+      picomatch: 4.0.5
 
   ts-api-utils@2.5.0(typescript@6.0.3):
     dependencies:
       typescript: 6.0.3
 
-  tsx@4.22.4:
+  tsx@4.23.0:
     dependencies:
-      esbuild: 0.28.0
+      esbuild: 0.28.1
     optionalDependencies:
       fsevents: 2.3.3
 
@@ -3984,9 +3992,9 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  use-debounce@10.1.1(@preact/compat@18.3.2(preact@10.29.3)):
+  use-debounce@10.1.1(@preact/compat@18.3.2(preact@10.29.4)):
     dependencies:
-      react: '@preact/compat@18.3.2(preact@10.29.3)'
+      react: '@preact/compat@18.3.2(preact@10.29.4)'
 
   which@2.0.2:
     dependencies:
